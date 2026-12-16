@@ -1,0 +1,7 @@
+* text=auto eol=lf
+
+# Preserve byte-for-byte prompt contents and hashed Studio deliverables.
+prompts/*.md -text
+*.luau -text whitespace=cr-at-eol
+*.rbxlx -text -diff
+*.rbxmx -text -diff

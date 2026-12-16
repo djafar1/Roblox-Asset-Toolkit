@@ -1,0 +1,25 @@
+# Blender and Studio working files
+*.blend[0-9]
+*.rbxl*.lock
+*.rbxm*.lock
+*.autosave
+_build/
+__pycache__/
+*.py[cod]
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+.vscode/
+.idea/
+
+# Private recordings and upload credentials
+*.mp4
+*.mov
+*.mkv
+*.webm
+recordings/
+.env
+.env.*
