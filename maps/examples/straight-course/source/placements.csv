@@ -1,0 +1,751 @@
+Placement,Kit ID,Area,Reference,X,Y,Z,Yaw degrees,Bounds axes,Width,Height,Depth,Role,Parts,Studded parts,Stud faces
+Spawn.Joinery.FenceCaps,Spawn.Joinery.FenceCaps,Spawn,Orchard-B2,0.0,8.0,25.0,0.00,pivot,108.860,2.095,26.370,Fence cap and pin set,78,40,80
+Spawn.Market.Stall1,Spawn.Market.Stall1,Spawn,Orchard-B1,-28.0,8.0,5.0,0.00,pivot,12.130,9.300,6.800,Market stall dressing,98,64,201
+Spawn.Market.Stall2,Spawn.Market.Stall2,Spawn,Orchard-B1,28.0,8.0,5.0,0.00,pivot,12.130,9.300,6.800,Market stall dressing,95,64,201
+Spawn.Market.TradeBoard1,Spawn.Market.TradeBoard1,Spawn,Orchard-B1,-43.5,14.65,0.53,0.00,pivot,12.850,5.310,0.625,Market sign,9,4,24
+Spawn.Market.TradeBoard2,Spawn.Market.TradeBoard2,Spawn,Orchard-B1,43.5,14.65,0.53,0.00,pivot,12.850,5.310,0.625,Market sign,9,4,24
+Spawn.Orchard.Rim_01,Spawn.Orchard.Rim_01,Spawn,Orchard-A2,-59.0,20.5,8.0,64.00,pivot,14.268,16.627,9.357,Terrace tree,29,23,118
+Spawn.Orchard.Rim_02,Spawn.Orchard.Rim_02,Spawn,Orchard-B3,-60.0,20.5,29.0,60.00,pivot,9.941,13.910,5.704,Terrace tree,23,23,107
+Spawn.Orchard.Rim_03,Spawn.Orchard.Rim_03,Spawn,Orchard-A2,-59.0,20.5,45.0,45.00,pivot,13.098,15.264,8.590,Terrace tree,29,23,118
+Spawn.Orchard.Rim_04,Spawn.Orchard.Rim_04,Spawn,Orchard-B3,59.0,20.5,13.0,-44.00,pivot,11.461,16.037,6.576,Terrace tree,23,23,107
+Spawn.Orchard.Rim_05,Spawn.Orchard.Rim_05,Spawn,Orchard-A2,60.0,20.5,32.0,-45.00,pivot,15.788,18.399,10.354,Terrace tree,29,24,120
+Spawn.Orchard.Rim_06,Spawn.Orchard.Rim_06,Spawn,Orchard-A2,59.0,20.5,49.0,-37.00,pivot,10.292,11.993,6.750,Terrace tree,29,23,117
+Spawn.Orchard.Rim_07,Spawn.Orchard.Rim_07,Spawn,Orchard-B3,-40.0,20.5,58.0,162.00,pivot,12.280,17.183,7.045,Terrace tree,23,23,127
+Spawn.Orchard.Rim_08,Spawn.Orchard.Rim_08,Spawn,Orchard-A2,-15.0,20.5,58.0,171.00,pivot,12.631,14.719,8.284,Terrace tree,29,23,118
+Spawn.Orchard.Rim_09,Spawn.Orchard.Rim_09,Spawn,Orchard-B3,12.0,20.5,58.0,165.00,pivot,11.461,16.037,6.576,Terrace tree,23,23,107
+Spawn.Orchard.Rim_10,Spawn.Orchard.Rim_10,Spawn,Orchard-A2,36.0,20.5,58.0,-161.00,pivot,12.748,14.855,8.360,Terrace tree,29,23,118
+Spawn.Turf.BackWall_Front,Spawn.Turf.BackWall_Front,Spawn,Orchard-A1,-0.0,19.0,54.0,-180.00,pivot,128.000,5.500,0.480,Projecting turf,53,53,230
+Spawn.Turf.L_Perimeter_Right,Spawn.Turf.L_Perimeter_Right,Spawn,Orchard-A1,-56.0,19.0,27.0,90.00,pivot,54.000,5.500,0.480,Projecting turf,22,22,97
+Spawn.Turf.L_UpperShoulder_Back,Spawn.Turf.L_UpperShoulder_Back,Spawn,Orchard-A1,-59.0,40.0,0.0,0.00,pivot,10.000,7.500,0.480,Projecting turf,8,8,34
+Spawn.Turf.R_Perimeter_Left,Spawn.Turf.R_Perimeter_Left,Spawn,Orchard-A1,56.0,19.0,27.0,-90.00,pivot,54.000,5.500,0.480,Projecting turf,20,20,89
+Spawn.Turf.R_UpperShoulder_Back,Spawn.Turf.R_UpperShoulder_Back,Spawn,Orchard-A1,59.0,40.0,0.0,0.00,pivot,10.000,7.500,0.480,Projecting turf,8,8,33
+Spawn.Wildflowers.Patch1_01,Spawn.Wildflowers.Patch1_01,Spawn,Orchard-B2,-51.0,8.0,2.0,0.00,pivot,6.038,2.532,4.136,Daisy clump,19,13,74
+Spawn.Wildflowers.Patch1_02,Spawn.Wildflowers.Patch1_02,Spawn,Orchard-B2,-37.0,8.0,1.7,0.00,pivot,4.288,1.798,2.775,Daisy clump,19,7,26
+Spawn.Wildflowers.Patch1_03,Spawn.Wildflowers.Patch1_03,Spawn,Orchard-B2,-22.0,8.0,1.6,0.00,pivot,3.150,1.321,2.165,Daisy clump,19,4,20
+Spawn.Wildflowers.Patch1_04,Spawn.Wildflowers.Patch1_04,Spawn,Orchard-B2,-54.0,8.0,16.0,90.00,pivot,3.981,1.670,2.742,Daisy clump,19,7,26
+Spawn.Wildflowers.Patch1_05,Spawn.Wildflowers.Patch1_05,Spawn,Orchard-B2,-59.0,20.5,4.0,90.00,pivot,5.469,2.294,3.730,Daisy clump,19,13,53
+Spawn.Wildflowers.Patch1_06,Spawn.Wildflowers.Patch1_06,Spawn,Orchard-B2,-59.0,20.5,22.0,90.00,pivot,6.781,2.844,4.669,Daisy clump,19,16,83
+Spawn.Wildflowers.Patch1_07,Spawn.Wildflowers.Patch1_07,Spawn,Orchard-B2,-59.0,20.5,39.0,90.00,pivot,4.769,2.000,3.259,Daisy clump,19,10,35
+Spawn.Wildflowers.Patch1_08,Spawn.Wildflowers.Patch1_08,Spawn,Orchard-B2,-59.0,20.5,50.0,90.00,pivot,4.988,2.092,3.392,Daisy clump,19,13,41
+Spawn.Wildflowers.Patch1_09,Spawn.Wildflowers.Patch1_09,Spawn,Orchard-B2,-49.0,20.5,56.0,-180.00,pivot,6.781,2.844,4.570,Daisy clump,19,16,83
+Spawn.Wildflowers.Patch1_10,Spawn.Wildflowers.Patch1_10,Spawn,Orchard-B2,-28.0,20.5,56.0,-180.00,pivot,4.506,1.890,3.085,Daisy clump,19,7,29
+Spawn.Wildflowers.Patch1_11,Spawn.Wildflowers.Patch1_11,Spawn,Orchard-B2,-5.0,20.5,56.0,-180.00,pivot,6.475,2.716,4.347,Daisy clump,19,13,77
+Spawn.Wildflowers.Patch2_01,Spawn.Wildflowers.Patch2_01,Spawn,Orchard-B2,51.0,8.0,2.0,0.00,pivot,6.038,2.532,4.141,Daisy clump,19,13,74
+Spawn.Wildflowers.Patch2_02,Spawn.Wildflowers.Patch2_02,Spawn,Orchard-B2,37.0,8.0,1.7,0.00,pivot,4.288,1.798,2.876,Daisy clump,19,7,26
+Spawn.Wildflowers.Patch2_03,Spawn.Wildflowers.Patch2_03,Spawn,Orchard-B2,22.0,8.0,1.6,0.00,pivot,3.150,1.321,2.143,Daisy clump,19,4,20
+Spawn.Wildflowers.Patch2_04,Spawn.Wildflowers.Patch2_04,Spawn,Orchard-B2,54.0,8.0,16.0,-90.00,pivot,3.981,1.670,2.735,Daisy clump,19,7,26
+Spawn.Wildflowers.Patch2_05,Spawn.Wildflowers.Patch2_05,Spawn,Orchard-B2,59.0,20.5,4.0,-90.00,pivot,5.469,2.294,3.769,Daisy clump,19,13,53
+Spawn.Wildflowers.Patch2_06,Spawn.Wildflowers.Patch2_06,Spawn,Orchard-B2,59.0,20.5,22.0,-90.00,pivot,6.781,2.844,4.673,Daisy clump,19,16,83
+Spawn.Wildflowers.Patch2_07,Spawn.Wildflowers.Patch2_07,Spawn,Orchard-B2,59.0,20.5,39.0,-90.00,pivot,4.769,2.000,3.208,Daisy clump,19,10,35
+Spawn.Wildflowers.Patch2_08,Spawn.Wildflowers.Patch2_08,Spawn,Orchard-B2,59.0,20.5,50.0,-90.00,pivot,4.988,2.092,3.383,Daisy clump,19,13,41
+Spawn.Wildflowers.Patch2_09,Spawn.Wildflowers.Patch2_09,Spawn,Orchard-B2,49.0,20.5,56.0,-180.00,pivot,6.781,2.844,4.633,Daisy clump,19,16,82
+Spawn.Wildflowers.Patch2_10,Spawn.Wildflowers.Patch2_10,Spawn,Orchard-B2,28.0,20.5,56.0,-180.00,pivot,4.506,1.890,3.108,Daisy clump,19,7,29
+Spawn.Wildflowers.Patch2_11,Spawn.Wildflowers.Patch2_11,Spawn,Orchard-B2,5.0,20.5,56.0,-180.00,pivot,6.475,2.716,4.402,Daisy clump,19,13,77
+Biome01.Orchard.Applecross Mill,Biome01.Orchard.Applecross Mill,Applecross Meadow,Orchard-A3,-27.56,32.0,-68.0,17.00,pivot,25.361,29.420,16.459,Windmill landmark,84,68,245
+Biome01.Orchard.LaneApple_01,Biome01.Orchard.LaneApple_01,Applecross Meadow,Orchard-A2,-17.201,0.0,-26.0,90.00,pivot,15.671,18.262,6.886,Lane tree,29,23,114
+Biome01.Orchard.LaneApple_04,Biome01.Orchard.LaneApple_04,Applecross Meadow,Orchard-A2,17.183,0.0,-71.0,-90.00,pivot,15.788,18.399,6.938,Lane tree,29,23,114
+Biome01.Orchard.LaneApple_05,Biome01.Orchard.LaneApple_05,Applecross Meadow,Orchard-A2,-17.781,0.0,-85.0,90.00,pivot,11.929,13.901,5.242,Lane tree,29,23,114
+Biome01.Orchard.LaneBirch_02,Biome01.Orchard.LaneBirch_02,Applecross Meadow,Orchard-B3,17.999,0.0,-39.0,-90.00,pivot,12.514,17.510,4.810,Lane tree,23,23,123
+Biome01.Orchard.LaneBirch_03,Biome01.Orchard.LaneBirch_03,Applecross Meadow,Orchard-B3,-18.151,0.0,-56.0,90.00,pivot,11.344,15.874,4.361,Lane tree,23,23,102
+Biome01.Orchard.LaneBirch_06,Biome01.Orchard.LaneBirch_06,Applecross Meadow,Orchard-B3,18.425,0.0,-94.0,-90.00,pivot,9.239,12.928,3.552,Lane tree,23,23,103
+Biome01.Orchard.Terrace_01,Biome01.Orchard.Terrace_01,Applecross Meadow,Orchard-A2,25.0,32.0,-37.0,-20.00,pivot,14.268,16.627,9.357,Terrace tree,29,23,114
+Biome01.Orchard.Terrace_02,Biome01.Orchard.Terrace_02,Applecross Meadow,Orchard-B3,30.0,32.0,-59.0,-38.00,pivot,10.058,14.074,5.771,Terrace tree,23,23,103
+Biome01.Orchard.Terrace_03,Biome01.Orchard.Terrace_03,Applecross Meadow,Orchard-A2,25.0,32.0,-81.0,-27.00,pivot,14.853,17.308,9.741,Terrace tree,29,24,116
+Biome01.Orchard.Terrace_04,Biome01.Orchard.Terrace_04,Applecross Meadow,Orchard-B3,30.0,32.0,-93.0,0.00,pivot,9.239,12.928,5.301,Terrace tree,23,23,103
+Biome01.Orchard.Terrace_05,Biome01.Orchard.Terrace_05,Applecross Meadow,Orchard-B3,-27.0,32.0,-24.0,31.00,pivot,9.941,13.910,5.704,Terrace tree,23,23,103
+Biome01.Orchard.Terrace_06,Biome01.Orchard.Terrace_06,Applecross Meadow,Orchard-A2,-31.0,32.0,-43.0,26.00,pivot,8.888,10.358,5.829,Terrace tree,29,23,114
+Biome01.Orchard.Terrace_07,Biome01.Orchard.Terrace_07,Applecross Meadow,Orchard-A2,-25.0,32.0,-89.0,3.00,pivot,13.098,15.264,8.590,Terrace tree,29,23,114
+Biome01.Orchard.Terrace_08,Biome01.Orchard.Terrace_08,Applecross Meadow,Orchard-A2,-45.0,41.5,-11.0,28.00,pivot,16.373,19.080,10.738,Terrace tree,29,24,116
+Biome01.Orchard.Terrace_09,Biome01.Orchard.Terrace_09,Applecross Meadow,Orchard-B3,-40.0,41.5,-34.0,27.00,pivot,11.929,16.692,6.844,Terrace tree,23,23,123
+Biome01.Orchard.Terrace_10,Biome01.Orchard.Terrace_10,Applecross Meadow,Orchard-A2,-46.0,41.5,-52.0,0.00,pivot,10.876,12.675,7.133,Terrace tree,29,23,114
+Biome01.Orchard.Terrace_11,Biome01.Orchard.Terrace_11,Applecross Meadow,Orchard-B3,-42.0,41.5,-84.0,45.00,pivot,17.075,23.892,9.797,Terrace tree,23,23,123
+Biome01.Orchard.Terrace_12,Biome01.Orchard.Terrace_12,Applecross Meadow,Orchard-B3,44.0,41.5,-13.0,-26.00,pivot,14.151,19.801,8.119,Terrace tree,23,23,123
+Biome01.Orchard.Terrace_13,Biome01.Orchard.Terrace_13,Applecross Meadow,Orchard-A2,40.0,41.5,-29.0,-29.00,pivot,9.707,11.312,6.366,Terrace tree,29,23,114
+Biome01.Orchard.Terrace_14,Biome01.Orchard.Terrace_14,Applecross Meadow,Orchard-A2,46.0,41.5,-53.0,-20.00,pivot,14.385,16.763,9.434,Terrace tree,29,23,114
+Biome01.Orchard.Terrace_15,Biome01.Orchard.Terrace_15,Applecross Meadow,Orchard-B3,43.0,41.5,-73.0,0.00,pivot,10.993,15.383,6.307,Terrace tree,23,23,103
+Biome01.Orchard.Terrace_16,Biome01.Orchard.Terrace_16,Applecross Meadow,Orchard-A2,45.0,41.5,-92.0,8.00,pivot,13.449,15.673,8.821,Terrace tree,29,23,114
+Biome01.Orchard.Terrace_17,Biome01.Orchard.Terrace_17,Applecross Meadow,Orchard-A2,-30.58,12.5,-4.88,40.00,pivot,8.420,9.813,5.522,Terrace tree,29,23,118
+Biome01.Orchard.Terrace_18,Biome01.Orchard.Terrace_18,Applecross Meadow,Orchard-B3,30.58,12.5,-4.88,-27.00,pivot,8.537,11.946,4.898,Terrace tree,23,23,107
+Biome01.TrailSigns.OrchardNo1,Biome01.TrailSigns.OrchardNo1,Applecross Meadow,Orchard-B2,-28.0,22.85,-15.58,0.00,pivot,8.870,5.190,0.920,Entrance sign joinery,12,8,40
+Biome01.TrailSigns.OrchardNo2,Biome01.TrailSigns.OrchardNo2,Applecross Meadow,Orchard-B2,28.0,22.85,-15.58,0.00,pivot,8.870,5.190,0.920,Entrance sign joinery,12,8,40
+Biome01.Turf.L_Entry_Back,Biome01.Turf.L_Entry_Back,Applecross Meadow,Orchard-A1,-28.0,11.2,0.0,0.00,pivot,16.480,3.300,0.480,Projecting turf,7,7,32
+Biome01.Turf.L_Entry_Right,Biome01.Turf.L_Entry_Right,Applecross Meadow,Orchard-A1,-20.0,11.2,-4.0,90.00,pivot,8.000,3.300,0.480,Projecting turf,3,3,15
+Biome01.Turf.L_HighWall_Back,Biome01.Turf.L_HighWall_Back,Applecross Meadow,Orchard-A1,-45.0,40.0,0.0,0.00,pivot,18.480,5.500,0.480,Projecting turf,8,8,35
+Biome01.Turf.L_HighWall_Right,Biome01.Turf.L_HighWall_Right,Applecross Meadow,Orchard-A1,-36.0,40.0,-50.0,90.00,pivot,100.000,7.500,0.480,Projecting turf,44,44,189
+Biome01.Turf.L_Landing_Back,Biome01.Turf.L_Landing_Back,Applecross Meadow,Orchard-A1,-28.0,13.7,-8.0,0.00,pivot,16.480,3.300,0.480,Projecting turf,6,6,27
+Biome01.Turf.L_Landing_Right,Biome01.Turf.L_Landing_Right,Applecross Meadow,Orchard-A1,-20.0,13.7,-12.0,90.00,pivot,8.000,3.300,0.480,Projecting turf,3,3,14
+Biome01.Turf.L_LowerWall_Back,Biome01.Turf.L_LowerWall_Back,Applecross Meadow,Orchard-A1,-28.0,30.5,-16.0,0.00,pivot,16.480,5.500,0.480,Projecting turf,9,9,39
+Biome01.Turf.L_LowerWall_Right,Biome01.Turf.L_LowerWall_Right,Applecross Meadow,Orchard-A1,-20.0,30.5,-58.0,90.00,pivot,84.000,7.500,0.480,Projecting turf,35,35,152
+Biome01.Turf.R_Entry_Back,Biome01.Turf.R_Entry_Back,Applecross Meadow,Orchard-A1,28.0,11.2,0.0,0.00,pivot,16.480,3.300,0.480,Projecting turf,7,7,32
+Biome01.Turf.R_Entry_Left,Biome01.Turf.R_Entry_Left,Applecross Meadow,Orchard-A1,20.0,11.2,-4.0,-90.00,pivot,8.000,3.300,0.480,Projecting turf,3,3,14
+Biome01.Turf.R_HighWall_Back,Biome01.Turf.R_HighWall_Back,Applecross Meadow,Orchard-A1,45.0,40.0,0.0,0.00,pivot,18.480,5.500,0.480,Projecting turf,9,9,39
+Biome01.Turf.R_HighWall_Left,Biome01.Turf.R_HighWall_Left,Applecross Meadow,Orchard-A1,36.0,40.0,-50.0,-90.00,pivot,100.000,7.500,0.480,Projecting turf,43,43,186
+Biome01.Turf.R_Landing_Back,Biome01.Turf.R_Landing_Back,Applecross Meadow,Orchard-A1,28.0,13.7,-8.0,0.00,pivot,16.480,3.300,0.480,Projecting turf,7,7,32
+Biome01.Turf.R_Landing_Left,Biome01.Turf.R_Landing_Left,Applecross Meadow,Orchard-A1,20.0,13.7,-12.0,-90.00,pivot,8.000,3.300,0.480,Projecting turf,3,3,14
+Biome01.Turf.R_LowerWall_Back,Biome01.Turf.R_LowerWall_Back,Applecross Meadow,Orchard-A1,28.0,30.5,-16.0,0.00,pivot,16.480,7.500,0.480,Projecting turf,10,10,43
+Biome01.Turf.R_LowerWall_Left,Biome01.Turf.R_LowerWall_Left,Applecross Meadow,Orchard-A1,20.0,30.5,-58.0,-90.00,pivot,84.000,7.500,0.480,Projecting turf,37,37,159
+Biome01.Wildflowers.Bank1_01,Biome01.Wildflowers.Bank1_01,Applecross Meadow,Orchard-B2,-22.8,12.5,-3.0,32.00,pivot,4.812,2.018,3.161,Daisy clump,19,13,41
+Biome01.Wildflowers.Bank1_02,Biome01.Wildflowers.Bank1_02,Applecross Meadow,Orchard-B2,-29.0,12.5,-5.0,32.00,pivot,3.938,1.652,2.668,Daisy clump,19,7,29
+Biome01.Wildflowers.Bank1_03,Biome01.Wildflowers.Bank1_03,Applecross Meadow,Orchard-B2,-24.8,15.0,-11.0,32.00,pivot,5.337,2.239,3.624,Daisy clump,19,13,53
+Biome01.Wildflowers.Bank1_04,Biome01.Wildflowers.Bank1_04,Applecross Meadow,Orchard-B2,-32.6,15.0,-12.0,32.00,pivot,4.113,1.725,2.682,Daisy clump,19,7,29
+Biome01.Wildflowers.Bank1_05,Biome01.Wildflowers.Bank1_05,Applecross Meadow,Orchard-B2,-22.8,32.0,-20.0,32.00,pivot,5.163,2.165,3.259,Daisy clump,19,13,37
+Biome01.Wildflowers.Bank1_06,Biome01.Wildflowers.Bank1_06,Applecross Meadow,Orchard-B2,-25.4,32.0,-39.0,32.00,pivot,3.719,1.560,2.549,Daisy clump,19,4,20
+Biome01.Wildflowers.Bank1_07,Biome01.Wildflowers.Bank1_07,Applecross Meadow,Orchard-B2,-22.9,32.0,-57.0,32.00,pivot,5.425,2.275,3.716,Daisy clump,19,13,50
+Biome01.Wildflowers.Bank1_08,Biome01.Wildflowers.Bank1_08,Applecross Meadow,Orchard-B2,-23.1,32.0,-78.0,32.00,pivot,4.550,1.908,3.051,Daisy clump,19,7,26
+Biome01.Wildflowers.Bank1_09,Biome01.Wildflowers.Bank1_09,Applecross Meadow,Orchard-B2,-25.4,32.0,-94.0,32.00,pivot,4.025,1.688,2.722,Daisy clump,19,7,26
+Biome01.Wildflowers.Bank1_10,Biome01.Wildflowers.Bank1_10,Applecross Meadow,Orchard-B2,-39.1,41.5,-6.0,32.00,pivot,5.162,2.165,3.513,Daisy clump,19,13,38
+Biome01.Wildflowers.Bank1_11,Biome01.Wildflowers.Bank1_11,Applecross Meadow,Orchard-B2,-40.0,41.5,-18.0,32.00,pivot,4.025,1.688,2.718,Daisy clump,19,7,26
+Biome01.Wildflowers.Bank1_12,Biome01.Wildflowers.Bank1_12,Applecross Meadow,Orchard-B2,-38.8,41.5,-52.0,32.00,pivot,6.213,2.606,4.119,Daisy clump,19,13,74
+Biome01.Wildflowers.Bank1_13,Biome01.Wildflowers.Bank1_13,Applecross Meadow,Orchard-B2,-42.0,41.5,-79.0,32.00,pivot,6.475,2.716,4.023,Daisy clump,19,13,74
+Biome01.Wildflowers.Bank2_01,Biome01.Wildflowers.Bank2_01,Applecross Meadow,Orchard-B2,22.8,12.5,-3.0,-32.00,pivot,4.812,2.018,3.291,Daisy clump,19,13,41
+Biome01.Wildflowers.Bank2_02,Biome01.Wildflowers.Bank2_02,Applecross Meadow,Orchard-B2,29.0,12.5,-5.0,-32.00,pivot,3.938,1.652,2.705,Daisy clump,19,7,29
+Biome01.Wildflowers.Bank2_03,Biome01.Wildflowers.Bank2_03,Applecross Meadow,Orchard-B2,24.8,15.0,-11.0,-32.00,pivot,5.337,2.239,3.648,Daisy clump,19,13,53
+Biome01.Wildflowers.Bank2_04,Biome01.Wildflowers.Bank2_04,Applecross Meadow,Orchard-B2,32.6,15.0,-12.0,-32.00,pivot,4.113,1.725,2.810,Daisy clump,19,7,29
+Biome01.Wildflowers.Bank2_05,Biome01.Wildflowers.Bank2_05,Applecross Meadow,Orchard-B2,22.8,32.0,-20.0,-32.00,pivot,5.163,2.165,3.516,Daisy clump,19,13,37
+Biome01.Wildflowers.Bank2_06,Biome01.Wildflowers.Bank2_06,Applecross Meadow,Orchard-B2,25.4,32.0,-39.0,-32.00,pivot,3.719,1.560,2.479,Daisy clump,19,4,20
+Biome01.Wildflowers.Bank2_07,Biome01.Wildflowers.Bank2_07,Applecross Meadow,Orchard-B2,22.9,32.0,-57.0,-32.00,pivot,5.425,2.275,3.665,Daisy clump,19,13,50
+Biome01.Wildflowers.Bank2_08,Biome01.Wildflowers.Bank2_08,Applecross Meadow,Orchard-B2,23.1,32.0,-78.0,-32.00,pivot,4.550,1.908,2.997,Daisy clump,19,7,26
+Biome01.Wildflowers.Bank2_09,Biome01.Wildflowers.Bank2_09,Applecross Meadow,Orchard-B2,25.4,32.0,-94.0,-32.00,pivot,4.025,1.688,2.655,Daisy clump,19,7,26
+Biome01.Wildflowers.Bank2_10,Biome01.Wildflowers.Bank2_10,Applecross Meadow,Orchard-B2,39.1,41.5,-6.0,-32.00,pivot,5.162,2.165,3.461,Daisy clump,19,13,38
+Biome01.Wildflowers.Bank2_11,Biome01.Wildflowers.Bank2_11,Applecross Meadow,Orchard-B2,40.0,41.5,-18.0,-32.00,pivot,4.025,1.688,2.725,Daisy clump,19,7,26
+Biome01.Wildflowers.Bank2_12,Biome01.Wildflowers.Bank2_12,Applecross Meadow,Orchard-B2,38.8,41.5,-52.0,-32.00,pivot,6.213,2.606,4.241,Daisy clump,19,13,74
+Biome01.Wildflowers.Bank2_13,Biome01.Wildflowers.Bank2_13,Applecross Meadow,Orchard-B2,42.0,41.5,-79.0,-32.00,pivot,6.475,2.716,4.428,Daisy clump,19,13,74
+Biome01.Wildflowers.Verge1_01,Biome01.Wildflowers.Verge1_01,Applecross Meadow,Orchard-B2,-19.294,0.0,-5.0,90.00,pivot,3.763,1.578,1.502,Daisy clump,19,4,20
+Biome01.Wildflowers.Verge1_02,Biome01.Wildflowers.Verge1_02,Applecross Meadow,Orchard-B2,-19.206,0.0,-19.0,90.00,pivot,4.375,1.835,1.667,Daisy clump,19,7,26
+Biome01.Wildflowers.Verge1_03,Biome01.Wildflowers.Verge1_03,Applecross Meadow,Orchard-B2,-19.381,0.0,-25.0,90.00,pivot,3.150,1.321,1.256,Daisy clump,19,4,20
+Biome01.Wildflowers.Verge1_04,Biome01.Wildflowers.Verge1_04,Applecross Meadow,Orchard-B2,-19.294,0.0,-29.0,90.00,pivot,3.763,1.578,1.506,Daisy clump,19,4,20
+Biome01.Wildflowers.Verge1_05,Biome01.Wildflowers.Verge1_05,Applecross Meadow,Orchard-B2,-19.206,0.0,-45.0,90.00,pivot,4.375,1.835,1.698,Daisy clump,19,7,26
+Biome01.Wildflowers.Verge1_06,Biome01.Wildflowers.Verge1_06,Applecross Meadow,Orchard-B2,-19.381,0.0,-56.0,90.00,pivot,3.150,1.321,1.242,Daisy clump,19,4,20
+Biome01.Wildflowers.Verge1_07,Biome01.Wildflowers.Verge1_07,Applecross Meadow,Orchard-B2,-19.294,0.0,-69.0,90.00,pivot,3.763,1.578,1.493,Daisy clump,19,4,20
+Biome01.Wildflowers.Verge1_08,Biome01.Wildflowers.Verge1_08,Applecross Meadow,Orchard-B2,-19.206,0.0,-86.0,90.00,pivot,4.375,1.835,1.707,Daisy clump,19,6,24
+Biome01.Wildflowers.Verge1_09,Biome01.Wildflowers.Verge1_09,Applecross Meadow,Orchard-B2,-19.381,0.0,-91.0,90.00,pivot,3.150,1.321,1.260,Daisy clump,19,4,20
+Biome01.Wildflowers.Verge2_01,Biome01.Wildflowers.Verge2_01,Applecross Meadow,Orchard-B2,19.294,0.0,-12.0,-90.00,pivot,3.763,1.578,1.502,Daisy clump,19,4,20
+Biome01.Wildflowers.Verge2_02,Biome01.Wildflowers.Verge2_02,Applecross Meadow,Orchard-B2,19.206,0.0,-23.0,-90.00,pivot,4.375,1.835,1.667,Daisy clump,19,7,26
+Biome01.Wildflowers.Verge2_03,Biome01.Wildflowers.Verge2_03,Applecross Meadow,Orchard-B2,19.381,0.0,-36.0,-90.00,pivot,3.150,1.321,1.256,Daisy clump,19,4,20
+Biome01.Wildflowers.Verge2_04,Biome01.Wildflowers.Verge2_04,Applecross Meadow,Orchard-B2,19.294,0.0,-41.0,-90.00,pivot,3.762,1.578,1.506,Daisy clump,19,4,20
+Biome01.Wildflowers.Verge2_05,Biome01.Wildflowers.Verge2_05,Applecross Meadow,Orchard-B2,19.206,0.0,-58.0,-90.00,pivot,4.375,1.835,1.698,Daisy clump,19,7,26
+Biome01.Wildflowers.Verge2_06,Biome01.Wildflowers.Verge2_06,Applecross Meadow,Orchard-B2,19.381,0.0,-68.0,-90.00,pivot,3.150,1.321,1.242,Daisy clump,19,4,20
+Biome01.Wildflowers.Verge2_07,Biome01.Wildflowers.Verge2_07,Applecross Meadow,Orchard-B2,19.294,0.0,-72.0,-90.00,pivot,3.763,1.578,1.493,Daisy clump,19,4,20
+Biome01.Wildflowers.Verge2_08,Biome01.Wildflowers.Verge2_08,Applecross Meadow,Orchard-B2,19.206,0.0,-84.0,-90.00,pivot,4.375,1.835,1.707,Daisy clump,19,7,26
+Biome01.Wildflowers.Verge2_09,Biome01.Wildflowers.Verge2_09,Applecross Meadow,Orchard-B2,19.381,0.0,-95.0,-90.00,pivot,3.150,1.321,1.260,Daisy clump,19,4,20
+Biome02-001,Biome02.Features.Sandstone layers -1,Sun Dunes,Detail 2,-20.0,0.0,-150.0,90.00,world,0.170,16.386,78.183,Static decorative,16,16,32
+Biome02-002,Biome02.Features.Sandstone layers 1,Sun Dunes,Detail 2,20.0,0.0,-150.0,-90.00,world,0.170,19.305,74.743,Static decorative,16,16,32
+Biome02-003,Biome02.Features.Sun relief -1 1,Sun Dunes,Detail 2,-20.0,21.0,-116.0,90.00,world,2.110,10.790,10.790,Static decorative,12,11,52
+Biome02-004,Biome02.Features.Sun relief -1 2,Sun Dunes,Detail 2,-20.0,17.0,-152.0,90.00,world,2.110,10.790,10.790,Static decorative,12,11,52
+Biome02-005,Biome02.Features.Sun relief -1 3,Sun Dunes,Detail 2,-20.0,21.0,-184.0,90.00,world,2.110,10.790,10.790,Static decorative,12,11,52
+Biome02-006,Biome02.Features.Sun relief 1 1,Sun Dunes,Detail 2,20.0,21.0,-125.0,-90.00,world,2.110,10.790,10.790,Static decorative,12,11,52
+Biome02-007,Biome02.Features.Sun relief 1 2,Sun Dunes,Detail 2,20.0,17.0,-168.0,-90.00,world,2.110,10.790,10.790,Static decorative,12,11,52
+Biome02-008,Biome02.Features.Sun relief 1 3,Sun Dunes,Detail 2,20.0,21.0,-191.0,-90.00,world,2.110,10.790,10.790,Static decorative,12,11,52
+Biome02-009,Biome02.Landmark,Sun Dunes,Sheet01-A1,27.481,32.0,-159.0,-11.00,world,15.750,24.783,16.767,Static decorative,92,91,348
+Biome02-010,Biome02.Scenery.01_Flowering Cactus,Sun Dunes,Sheet01-A3,-17.1,0.0,-110.0,37.00,world,3.895,5.587,3.407,Static decorative,12,12,59
+Biome02-011,Biome02.Scenery.02_Date Palm,Sun Dunes,Sheet01-A2,-16.43,0.083,-121.161,66.00,world,6.437,6.874,6.214,Static decorative,28,28,161
+Biome02-012,Biome02.Scenery.03_Flowering Cactus,Sun Dunes,Sheet01-A3,-17.069,0.0,-138.373,34.00,world,4.981,6.984,4.152,Static decorative,12,12,59
+Biome02-013,Biome02.Scenery.04_Date Palm,Sun Dunes,Sheet01-A2,-15.671,0.094,-172.199,77.00,world,7.210,7.773,7.266,Static decorative,28,28,161
+Biome02-014,Biome02.Scenery.05_Flowering Cactus,Sun Dunes,Sheet01-A3,-17.1,0.0,-187.868,51.00,world,3.154,5.277,3.617,Static decorative,12,12,55
+Biome02-015,Biome02.Scenery.06_Date Palm,Sun Dunes,Sheet01-A2,-27.1,32.139,-118.59,43.00,world,10.703,11.539,10.787,Static decorative,28,28,161
+Biome02-016,Biome02.Scenery.07_Flowering Cactus,Sun Dunes,Sheet01-A3,-27.1,32.0,-131.572,18.00,world,6.175,8.070,3.931,Static decorative,12,12,59
+Biome02-017,Biome02.Scenery.08_Date Palm,Sun Dunes,Sheet01-A2,-27.1,32.119,-147.312,35.00,world,8.898,9.891,9.255,Static decorative,28,28,161
+Biome02-018,Biome02.Scenery.09_Flowering Cactus,Sun Dunes,Sheet01-A3,-27.1,32.0,-166.998,19.00,world,8.474,11.097,5.493,Static decorative,12,12,63
+Biome02-019,Biome02.Scenery.10_Date Palm,Sun Dunes,Sheet01-A2,-27.1,32.161,-186.314,41.00,world,12.357,13.399,12.552,Static decorative,28,28,161
+Biome02-020,Biome02.Scenery.11_Date Palm,Sun Dunes,Sheet01-A2,-44.6,41.634,-111.001,46.19,world,10.356,11.091,10.308,Static decorative,28,28,161
+Biome02-021,Biome02.Scenery.12_Flowering Cactus,Sun Dunes,Sheet01-A3,-44.6,41.5,-134.863,35.11,world,10.330,14.599,8.764,Static decorative,12,12,63
+Biome02-022,Biome02.Scenery.13_Date Palm,Sun Dunes,Sheet01-A2,-44.6,41.626,-160.413,23.18,world,9.511,10.481,9.821,Static decorative,28,28,161
+Biome02-023,Biome02.Scenery.14_Date Palm,Sun Dunes,Sheet01-A2,-43.821,41.691,-185.3,21.80,world,14.450,15.829,14.840,Static decorative,28,28,161
+Biome02-024,Biome02.Scenery.15_Flowering Cactus,Sun Dunes,Sheet01-A3,17.1,0.0,-114.0,-37.00,world,3.895,5.587,3.244,Static decorative,12,12,59
+Biome02-025,Biome02.Scenery.16_Date Palm,Sun Dunes,Sheet01-A2,16.252,0.083,-134.721,-66.00,world,6.438,6.874,6.214,Static decorative,28,28,161
+Biome02-026,Biome02.Scenery.17_Flowering Cactus,Sun Dunes,Sheet01-A3,17.069,0.0,-150.971,-34.00,world,4.981,6.984,3.864,Static decorative,12,12,59
+Biome02-027,Biome02.Scenery.18_Date Palm,Sun Dunes,Sheet01-A2,16.239,0.094,-159.149,-77.00,world,7.210,7.773,7.266,Static decorative,28,28,161
+Biome02-028,Biome02.Scenery.19_Flowering Cactus,Sun Dunes,Sheet01-A3,17.1,0.0,-178.18,-51.00,world,3.266,5.277,3.617,Static decorative,12,12,55
+Biome02-029,Biome02.Scenery.20_Date Palm,Sun Dunes,Sheet01-A2,15.844,0.093,-192.0,-63.00,world,7.210,7.728,6.876,Static decorative,28,28,161
+Biome02-030,Biome02.Scenery.21_Date Palm,Sun Dunes,Sheet01-A2,27.2,32.139,-116.213,-43.00,world,10.703,11.539,10.787,Static decorative,28,28,161
+Biome02-031,Biome02.Scenery.22_Flowering Cactus,Sun Dunes,Sheet01-A3,27.1,32.0,-129.611,-18.00,world,6.175,8.070,3.494,Static decorative,12,12,59
+Biome02-032,Biome02.Scenery.23_Flowering Cactus,Sun Dunes,Sheet01-A3,27.1,32.0,-177.0,-21.00,world,5.484,7.217,3.303,Static decorative,12,12,59
+Biome02-033,Biome02.Scenery.24_Date Palm,Sun Dunes,Sheet01-A2,27.1,32.161,-186.314,-41.00,world,12.357,13.399,12.552,Static decorative,28,28,161
+Biome02-034,Biome02.Scenery.25_Date Palm,Sun Dunes,Sheet01-A2,44.6,41.613,-113.952,-46.11,world,8.720,9.340,8.682,Static decorative,28,28,161
+Biome02-035,Biome02.Scenery.26_Date Palm,Sun Dunes,Sheet01-A2,44.6,41.615,-136.86,-56.59,world,8.921,9.555,8.522,Static decorative,28,28,161
+Biome02-036,Biome02.Scenery.27_Flowering Cactus,Sun Dunes,Sheet01-A3,44.6,41.5,-158.852,-20.98,world,9.229,12.144,5.556,Static decorative,12,12,63
+Biome02-037,Biome02.Scenery.28_Date Palm,Sun Dunes,Sheet01-A2,47.507,41.715,-182.1,-21.71,world,16.280,17.827,16.713,Static decorative,28,28,161
+Biome02-038,Biome02.TerrainTrim.Arrival,Sun Dunes,Hanging sign,-15.95,13.4,-103.1,0.00,world,8.640,7.999,0.760,Static decorative,10,8,26
+Biome02-039,Biome02.TerrainTrim.L_Inner,Sun Dunes,Terrace,-20.0,30.5,-150.0,90.00,world,0.480,7.500,100.000,Static decorative,45,45,193
+Biome02-040,Biome02.TerrainTrim.L_Outer,Sun Dunes,Terrace,-36.0,40.0,-150.0,90.00,world,0.480,7.500,100.000,Static decorative,48,48,205
+Biome02-041,Biome02.TerrainTrim.L_Trailboard,Sun Dunes,High sign,-22.8,39.55,-100.19,0.00,world,7.680,3.880,0.460,Static decorative,6,6,12
+Biome02-042,Biome02.TerrainTrim.R_Inner,Sun Dunes,Terrace,20.0,30.5,-150.0,-90.00,world,0.480,7.500,100.000,Static decorative,48,48,205
+Biome02-043,Biome02.TerrainTrim.R_Outer,Sun Dunes,Terrace,36.0,40.0,-150.0,-90.00,world,0.480,7.500,100.000,Static decorative,45,45,193
+Biome02-044,Biome02.TerrainTrim.R_Trailboard,Sun Dunes,High sign,22.8,39.55,-100.19,0.00,world,7.680,3.880,0.460,Static decorative,6,6,12
+Biome03-001,Biome03.Features.Reef shoal -1 1,Coral Coast,Detail 3,-20.0,19.0,-229.0,90.00,world,1.130,9.181,12.753,Static decorative,20,16,81
+Biome03-002,Biome03.Features.Reef shoal -1 2,Coral Coast,Detail 3,-20.0,17.0,-264.0,90.00,world,1.130,9.144,12.753,Static decorative,20,17,87
+Biome03-003,Biome03.Features.Reef shoal -1 3,Coral Coast,Detail 3,-20.0,19.0,-290.0,90.00,world,1.130,9.179,12.753,Static decorative,20,16,81
+Biome03-004,Biome03.Features.Reef shoal 1 1,Coral Coast,Detail 3,20.0,19.0,-217.0,-90.00,world,1.130,8.772,12.753,Static decorative,20,17,87
+Biome03-005,Biome03.Features.Reef shoal 1 2,Coral Coast,Detail 3,20.0,17.0,-250.0,-90.00,world,1.130,9.325,12.753,Static decorative,20,17,87
+Biome03-006,Biome03.Features.Reef shoal 1 3,Coral Coast,Detail 3,20.0,19.0,-282.0,-90.00,world,1.130,8.994,12.753,Static decorative,20,16,81
+Biome03-007,Biome03.Landmark,Coral Coast,Sheet01-B1,-27.483,32.0,-259.0,11.00,world,15.425,31.110,15.869,Static decorative,77,49,205
+Biome03-008,Biome03.Scenery.01_Pearl Shell,Coral Coast,Sheet01-B3,-16.371,0.0,-214.0,37.00,world,5.851,4.406,5.298,Static decorative,17,17,83
+Biome03-009,Biome03.Scenery.02_Branch Coral,Coral Coast,Sheet01-B2,-16.804,0.0,-233.756,66.00,world,6.238,11.984,10.847,Static decorative,28,28,133
+Biome03-010,Biome03.Scenery.03_Pearl Shell,Coral Coast,Sheet01-B3,-15.619,0.0,-251.476,34.00,world,7.210,5.349,6.249,Static decorative,17,17,87
+Biome03-011,Biome03.Scenery.04_Branch Coral,Coral Coast,Sheet01-B2,-17.1,0.0,-261.561,77.00,world,4.719,10.272,9.740,Static decorative,28,28,133
+Biome03-012,Biome03.Scenery.05_Pearl Shell,Coral Coast,Sheet01-B3,-16.906,0.0,-278.118,51.00,world,5.091,4.162,5.484,Static decorative,17,17,83
+Biome03-013,Biome03.Scenery.06_Branch Coral,Coral Coast,Sheet01-B2,-17.1,0.0,-292.0,63.00,world,4.228,7.918,7.027,Static decorative,28,28,133
+Biome03-014,Biome03.Scenery.07_Branch Coral,Coral Coast,Sheet01-B2,-27.1,32.0,-217.221,43.00,world,11.132,14.766,10.497,Static decorative,28,28,133
+Biome03-015,Biome03.Scenery.08_Pearl Shell,Coral Coast,Sheet01-B3,-27.1,32.0,-229.14,18.00,world,9.185,6.365,6.072,Static decorative,17,17,87
+Biome03-016,Biome03.Scenery.09_Pearl Shell,Coral Coast,Sheet01-B3,-27.1,32.0,-277.0,21.00,world,8.102,5.692,5.665,Static decorative,17,17,87
+Biome03-017,Biome03.Scenery.10_Branch Coral,Coral Coast,Sheet01-B2,-27.1,32.0,-287.634,41.00,world,9.525,12.305,8.466,Static decorative,28,28,133
+Biome03-018,Biome03.Scenery.11_Branch Coral,Coral Coast,Sheet01-B2,-44.6,41.5,-213.956,49.60,world,10.353,15.203,11.857,Static decorative,28,28,133
+Biome03-019,Biome03.Scenery.12_Branch Coral,Coral Coast,Sheet01-B2,-44.6,41.5,-237.178,33.13,world,9.027,10.696,6.314,Static decorative,28,28,133
+Biome03-020,Biome03.Scenery.13_Pearl Shell,Coral Coast,Sheet01-B3,-44.6,41.5,-261.024,28.67,world,13.029,9.428,10.363,Static decorative,17,17,87
+Biome03-021,Biome03.Scenery.14_Branch Coral,Coral Coast,Sheet01-B2,-44.971,41.5,-283.037,17.65,world,16.353,17.506,8.874,Static decorative,28,28,133
+Biome03-022,Biome03.Scenery.15_Pearl Shell,Coral Coast,Sheet01-B3,16.371,0.0,-210.0,-37.00,world,5.851,4.406,5.298,Static decorative,17,17,83
+Biome03-023,Biome03.Scenery.16_Branch Coral,Coral Coast,Sheet01-B2,16.39,0.0,-223.089,-66.00,world,6.410,11.984,10.847,Static decorative,28,28,133
+Biome03-024,Biome03.Scenery.17_Pearl Shell,Coral Coast,Sheet01-B3,15.619,0.0,-241.967,-34.00,world,7.210,5.349,6.249,Static decorative,17,17,87
+Biome03-025,Biome03.Scenery.18_Branch Coral,Coral Coast,Sheet01-B2,17.066,0.0,-270.122,-77.00,world,4.988,10.272,9.740,Static decorative,28,28,133
+Biome03-026,Biome03.Scenery.19_Pearl Shell,Coral Coast,Sheet01-B3,16.906,0.0,-287.947,-51.00,world,5.091,4.162,5.484,Static decorative,17,17,83
+Biome03-027,Biome03.Scenery.20_Branch Coral,Coral Coast,Sheet01-B2,27.1,32.0,-216.778,-43.00,world,11.132,14.766,10.497,Static decorative,28,28,133
+Biome03-028,Biome03.Scenery.21_Pearl Shell,Coral Coast,Sheet01-B3,27.1,32.0,-230.897,-18.00,world,9.185,6.365,6.067,Static decorative,17,17,87
+Biome03-029,Biome03.Scenery.22_Branch Coral,Coral Coast,Sheet01-B2,28.059,32.0,-247.124,-35.00,world,14.720,17.762,10.917,Static decorative,28,28,133
+Biome03-030,Biome03.Scenery.23_Pearl Shell,Coral Coast,Sheet01-B3,27.1,32.0,-265.241,-19.00,world,12.576,8.752,8.462,Static decorative,17,17,87
+Biome03-031,Biome03.Scenery.24_Branch Coral,Coral Coast,Sheet01-B2,27.1,32.0,-286.026,-41.00,world,9.525,12.305,8.466,Static decorative,28,28,133
+Biome03-032,Biome03.Scenery.25_Branch Coral,Coral Coast,Sheet01-B2,44.6,41.5,-211.485,-49.68,world,10.173,14.960,11.680,Static decorative,28,28,133
+Biome03-033,Biome03.Scenery.26_Pearl Shell,Coral Coast,Sheet01-B3,44.6,41.5,-236.196,-47.02,world,14.508,11.507,14.875,Static decorative,17,17,87
+Biome03-034,Biome03.Scenery.27_Branch Coral,Coral Coast,Sheet01-B2,44.771,41.5,-258.019,-25.98,world,15.848,17.732,9.390,Static decorative,28,28,133
+Biome03-035,Biome03.Scenery.28_Branch Coral,Coral Coast,Sheet01-B2,45.251,41.5,-285.089,-32.70,world,16.684,19.690,11.512,Static decorative,28,28,133
+Biome03-036,Biome03.TerrainTrim.Arrival,Coral Coast,Hanging sign,15.95,13.4,-203.1,0.00,world,8.640,7.999,0.760,Static decorative,10,8,26
+Biome03-037,Biome03.TerrainTrim.L_Inner,Coral Coast,Terrace,-20.0,30.5,-250.0,90.00,world,0.480,7.500,100.000,Static decorative,46,46,198
+Biome03-038,Biome03.TerrainTrim.L_Outer,Coral Coast,Terrace,-36.0,40.0,-250.0,90.00,world,0.480,7.500,100.000,Static decorative,45,45,193
+Biome03-039,Biome03.TerrainTrim.L_Trailboard,Coral Coast,High sign,-22.8,39.55,-200.19,0.00,world,7.680,3.880,0.460,Static decorative,6,6,12
+Biome03-040,Biome03.TerrainTrim.R_Inner,Coral Coast,Terrace,20.0,30.5,-250.0,-90.00,world,0.480,7.500,100.000,Static decorative,47,47,201
+Biome03-041,Biome03.TerrainTrim.R_Outer,Coral Coast,Terrace,36.0,40.0,-250.0,-90.00,world,0.480,7.500,100.000,Static decorative,50,50,212
+Biome03-042,Biome03.TerrainTrim.R_Trailboard,Coral Coast,High sign,22.8,39.55,-200.19,0.00,world,7.680,3.880,0.460,Static decorative,6,6,12
+Biome04-001,Biome04.Features.Moss lantern -1 1,Lantern Fen,Detail 4,-20.0,0.0,-324.0,90.00,world,5.080,15.165,9.640,Static decorative,24,19,111
+Biome04-002,Biome04.Features.Moss lantern -1 2,Lantern Fen,Detail 4,-20.0,0.0,-361.0,90.00,world,5.080,15.165,9.640,Static decorative,24,19,111
+Biome04-003,Biome04.Features.Moss lantern -1 3,Lantern Fen,Detail 4,-20.0,0.0,-389.0,90.00,world,5.080,15.165,9.640,Static decorative,24,19,111
+Biome04-004,Biome04.Features.Moss lantern 1 1,Lantern Fen,Detail 4,20.0,0.0,-314.0,-90.00,world,5.080,15.165,9.640,Static decorative,24,19,111
+Biome04-005,Biome04.Features.Moss lantern 1 2,Lantern Fen,Detail 4,20.0,0.0,-340.0,-90.00,world,5.080,15.165,9.640,Static decorative,24,19,111
+Biome04-006,Biome04.Features.Moss lantern 1 3,Lantern Fen,Detail 4,20.0,0.0,-378.0,-90.00,world,5.080,15.165,9.640,Static decorative,24,19,111
+Biome04-007,Biome04.Landmark,Lantern Fen,Sheet02-A1,27.0,32.0,-359.0,-11.00,world,14.764,24.975,17.627,Static decorative,106,93,484
+Biome04-008,Biome04.Scenery.01_Lotus Pool,Lantern Fen,Sheet02-A3,-16.996,0.251,-310.0,37.00,world,5.129,3.793,4.884,Static decorative,20,14,67
+Biome04-009,Biome04.Scenery.02_Weeping Willow,Lantern Fen,Sheet02-A2,-16.519,0.242,-324.08,66.00,world,6.438,10.957,8.888,Static decorative,23,23,130
+Biome04-010,Biome04.Scenery.03_Lotus Pool,Lantern Fen,Sheet02-A3,-16.353,0.313,-338.089,34.00,world,6.413,4.741,5.993,Static decorative,20,17,85
+Biome04-011,Biome04.Scenery.04_Weeping Willow,Lantern Fen,Sheet02-A2,-16.393,0.31,-372.413,77.00,world,6.799,14.072,11.268,Static decorative,23,23,130
+Biome04-012,Biome04.Scenery.05_Lotus Pool,Lantern Fen,Sheet02-A3,-17.1,0.237,-383.874,51.00,world,4.662,3.582,4.835,Static decorative,20,14,67
+Biome04-013,Biome04.Scenery.06_Weeping Willow,Lantern Fen,Sheet02-A2,-27.1,32.311,-315.587,43.00,world,10.703,14.090,10.396,Static decorative,23,23,130
+Biome04-014,Biome04.Scenery.07_Lotus Pool,Lantern Fen,Sheet02-A3,-27.1,32.362,-332.297,18.00,world,7.084,5.479,5.991,Static decorative,20,17,85
+Biome04-015,Biome04.Scenery.08_Weeping Willow,Lantern Fen,Sheet02-A2,-27.1,32.248,-346.528,35.00,world,8.898,11.235,7.680,Static decorative,23,23,130
+Biome04-016,Biome04.Scenery.09_Lotus Pool,Lantern Fen,Sheet02-A3,-27.1,32.498,-364.774,19.00,world,9.792,7.534,8.323,Static decorative,20,17,101
+Biome04-017,Biome04.Scenery.10_Weeping Willow,Lantern Fen,Sheet02-A2,-27.159,32.372,-386.744,41.00,world,12.965,16.857,12.231,Static decorative,23,23,130
+Biome04-018,Biome04.Scenery.11_Weeping Willow,Lantern Fen,Sheet02-A2,-44.6,41.763,-313.12,45.46,world,8.909,11.933,8.969,Static decorative,23,23,130
+Biome04-019,Biome04.Scenery.12_Lotus Pool,Lantern Fen,Sheet02-A3,-44.6,42.128,-334.848,52.24,world,12.275,9.494,12.831,Static decorative,20,20,113
+Biome04-020,Biome04.Scenery.13_Weeping Willow,Lantern Fen,Sheet02-A2,-44.6,41.791,-359.592,51.37,world,9.384,13.218,10.299,Static decorative,23,23,130
+Biome04-021,Biome04.Scenery.14_Weeping Willow,Lantern Fen,Sheet02-A2,-44.914,41.946,-382.967,34.35,world,16.062,20.231,13.729,Static decorative,23,23,130
+Biome04-022,Biome04.Scenery.15_Lotus Pool,Lantern Fen,Sheet02-A3,16.996,0.251,-314.0,-37.00,world,5.129,3.793,4.884,Static decorative,20,14,67
+Biome04-023,Biome04.Scenery.16_Weeping Willow,Lantern Fen,Sheet02-A2,16.521,0.241,-333.268,-66.00,world,6.438,10.949,8.882,Static decorative,23,23,130
+Biome04-024,Biome04.Scenery.17_Lotus Pool,Lantern Fen,Sheet02-A3,16.353,0.313,-348.395,-34.00,world,6.413,4.741,5.993,Static decorative,20,17,85
+Biome04-025,Biome04.Scenery.18_Weeping Willow,Lantern Fen,Sheet02-A2,16.393,0.31,-361.986,-77.00,world,6.821,14.072,11.268,Static decorative,23,23,130
+Biome04-026,Biome04.Scenery.19_Lotus Pool,Lantern Fen,Sheet02-A3,17.1,0.237,-376.15,-51.00,world,4.662,3.582,4.835,Static decorative,20,14,67
+Biome04-027,Biome04.Scenery.20_Weeping Willow,Lantern Fen,Sheet02-A2,16.39,0.239,-392.0,-63.00,world,6.682,10.847,8.775,Static decorative,23,23,130
+Biome04-028,Biome04.Scenery.21_Weeping Willow,Lantern Fen,Sheet02-A2,27.1,32.311,-319.066,-43.00,world,10.703,14.090,10.396,Static decorative,23,23,130
+Biome04-029,Biome04.Scenery.22_Lotus Pool,Lantern Fen,Sheet02-A3,27.1,32.362,-329.825,-18.00,world,7.084,5.479,6.020,Static decorative,20,17,85
+Biome04-030,Biome04.Scenery.23_Lotus Pool,Lantern Fen,Sheet02-A3,27.1,32.324,-377.0,-21.00,world,6.428,4.900,5.547,Static decorative,20,17,85
+Biome04-031,Biome04.Scenery.24_Weeping Willow,Lantern Fen,Sheet02-A2,27.159,32.372,-388.455,-41.00,world,12.965,16.857,12.231,Static decorative,23,23,130
+Biome04-032,Biome04.Scenery.25_Weeping Willow,Lantern Fen,Sheet02-A2,44.6,41.823,-313.569,-17.78,world,11.837,14.633,7.693,Static decorative,23,23,130
+Biome04-033,Biome04.Scenery.26_Weeping Willow,Lantern Fen,Sheet02-A2,44.6,41.809,-336.47,-41.67,world,10.733,14.012,10.225,Static decorative,23,23,130
+Biome04-034,Biome04.Scenery.27_Lotus Pool,Lantern Fen,Sheet02-A3,44.6,42.05,-361.424,-19.69,world,10.847,8.317,9.299,Static decorative,20,17,101
+Biome04-035,Biome04.Scenery.28_Weeping Willow,Lantern Fen,Sheet02-A2,44.6,41.799,-383.605,-54.89,world,9.265,13.536,10.716,Static decorative,23,23,130
+Biome04-036,Biome04.TerrainTrim.Arrival,Lantern Fen,Hanging sign,-15.95,13.4,-303.1,0.00,world,8.640,7.999,0.760,Static decorative,10,8,26
+Biome04-037,Biome04.TerrainTrim.L_Inner,Lantern Fen,Terrace,-20.0,30.5,-350.0,90.00,world,0.480,7.500,100.000,Static decorative,47,47,201
+Biome04-038,Biome04.TerrainTrim.L_Outer,Lantern Fen,Terrace,-36.0,40.0,-350.0,90.00,world,0.480,7.500,100.000,Static decorative,46,46,198
+Biome04-039,Biome04.TerrainTrim.L_Trailboard,Lantern Fen,High sign,-22.8,39.55,-300.19,0.00,world,7.680,3.880,0.460,Static decorative,6,6,12
+Biome04-040,Biome04.TerrainTrim.R_Inner,Lantern Fen,Terrace,20.0,30.5,-350.0,-90.00,world,0.480,7.500,100.000,Static decorative,47,47,202
+Biome04-041,Biome04.TerrainTrim.R_Outer,Lantern Fen,Terrace,36.0,40.0,-350.0,-90.00,world,0.480,7.500,100.000,Static decorative,47,47,202
+Biome04-042,Biome04.TerrainTrim.R_Trailboard,Lantern Fen,High sign,22.8,39.55,-300.19,0.00,world,7.680,3.880,0.460,Static decorative,6,6,12
+Biome05-001,Biome05.Features.Vault -1 1,Frostbells,Detail 5,-20.0,0.0,-422.0,90.00,world,2.790,17.675,8.940,Static decorative,15,15,80
+Biome05-002,Biome05.Features.Vault -1 2,Frostbells,Detail 5,-20.0,0.0,-450.65,90.00,world,2.790,19.675,8.940,Static decorative,15,15,80
+Biome05-003,Biome05.Features.Vault -1 3,Frostbells,Detail 5,-20.0,0.0,-478.65,90.00,world,2.790,17.675,8.940,Static decorative,15,15,80
+Biome05-004,Biome05.Features.Vault 1 1,Frostbells,Detail 5,20.0,0.0,-413.0,-90.00,world,2.790,17.675,8.940,Static decorative,15,15,80
+Biome05-005,Biome05.Features.Vault 1 2,Frostbells,Detail 5,20.0,0.0,-446.0,-90.00,world,2.790,19.675,8.940,Static decorative,15,15,80
+Biome05-006,Biome05.Features.Vault 1 3,Frostbells,Detail 5,20.0,0.0,-474.0,-90.00,world,2.790,17.675,8.940,Static decorative,15,15,80
+Biome05-007,Biome05.Features.Vault 1 4,Frostbells,Detail 5,20.0,0.0,-489.0,-90.00,world,2.790,19.675,8.940,Static decorative,15,15,80
+Biome05-008,Biome05.Landmark,Frostbells,Sheet02-B1,-27.725,32.0,-459.0,11.00,world,15.750,30.798,16.527,Static decorative,85,62,291
+Biome05-009,Biome05.Scenery.01_Ice Needles,Frostbells,Sheet02-B3,-17.1,0.0,-414.0,37.00,world,4.648,5.746,4.420,Static decorative,20,19,68
+Biome05-010,Biome05.Scenery.02_Snow Fir,Frostbells,Sheet02-B2,-16.341,0.0,-436.936,66.00,world,6.438,9.921,6.438,Static decorative,23,23,123
+Biome05-011,Biome05.Scenery.03_Ice Needles,Frostbells,Sheet02-B3,-16.877,0.0,-450.235,34.00,world,5.900,7.182,5.444,Static decorative,20,19,74
+Biome05-012,Biome05.Scenery.04_Snow Fir,Frostbells,Sheet02-B2,-15.955,0.0,-461.708,77.00,world,7.210,11.654,7.210,Static decorative,23,23,123
+Biome05-013,Biome05.Scenery.05_Ice Needles,Frostbells,Sheet02-B3,-17.1,0.0,-479.309,51.00,world,4.168,5.426,4.425,Static decorative,20,17,64
+Biome05-014,Biome05.Scenery.06_Snow Fir,Frostbells,Sheet02-B2,-15.955,0.0,-492.0,63.00,world,7.210,11.042,7.210,Static decorative,23,23,123
+Biome05-015,Biome05.Scenery.07_Snow Fir,Frostbells,Sheet02-B2,-27.708,32.0,-415.85,43.00,world,14.456,22.425,14.456,Static decorative,23,23,123
+Biome05-016,Biome05.Scenery.08_Ice Needles,Frostbells,Sheet02-B3,-27.1,32.0,-429.737,18.00,world,7.464,8.299,5.649,Static decorative,20,20,79
+Biome05-017,Biome05.Scenery.09_Ice Needles,Frostbells,Sheet02-B3,-27.1,32.0,-477.0,21.00,world,6.596,7.421,5.165,Static decorative,20,19,74
+Biome05-018,Biome05.Scenery.10_Snow Fir,Frostbells,Sheet02-B2,-27.1,32.0,-489.538,41.00,world,12.118,18.688,12.118,Static decorative,23,23,123
+Biome05-019,Biome05.Scenery.11_Snow Fir,Frostbells,Sheet02-B2,-44.716,41.5,-414.101,49.11,world,16.071,24.777,16.071,Static decorative,23,23,123
+Biome05-020,Biome05.Scenery.12_Snow Fir,Frostbells,Sheet02-B2,-44.6,41.5,-438.104,39.84,world,10.469,16.098,10.469,Static decorative,23,23,123
+Biome05-021,Biome05.Scenery.13_Ice Needles,Frostbells,Sheet02-B3,-44.6,41.5,-457.963,31.77,world,12.429,14.959,11.192,Static decorative,20,20,83
+Biome05-022,Biome05.Scenery.14_Snow Fir,Frostbells,Sheet02-B2,-44.709,41.5,-485.545,50.04,world,16.059,24.700,16.059,Static decorative,23,23,123
+Biome05-023,Biome05.Scenery.15_Ice Needles,Frostbells,Sheet02-B3,17.1,0.0,-410.0,-37.00,world,4.752,5.746,4.376,Static decorative,20,19,68
+Biome05-024,Biome05.Scenery.16_Snow Fir,Frostbells,Sheet02-B2,16.341,0.0,-422.917,-66.00,world,6.438,9.921,6.438,Static decorative,23,23,123
+Biome05-025,Biome05.Scenery.17_Ice Needles,Frostbells,Sheet02-B3,16.585,0.0,-438.542,-34.00,world,6.051,7.182,5.389,Static decorative,20,19,74
+Biome05-026,Biome05.Scenery.18_Snow Fir,Frostbells,Sheet02-B2,15.955,0.0,-472.772,-77.00,world,7.210,11.654,7.210,Static decorative,23,23,123
+Biome05-027,Biome05.Scenery.19_Ice Needles,Frostbells,Sheet02-B3,17.1,0.0,-484.024,-51.00,world,4.210,5.426,4.338,Static decorative,20,17,64
+Biome05-028,Biome05.Scenery.20_Snow Fir,Frostbells,Sheet02-B2,27.708,32.0,-417.95,-43.00,world,14.456,22.425,14.456,Static decorative,23,23,123
+Biome05-029,Biome05.Scenery.21_Ice Needles,Frostbells,Sheet02-B3,27.1,32.0,-429.995,-18.00,world,7.464,8.299,5.446,Static decorative,20,20,79
+Biome05-030,Biome05.Scenery.22_Snow Fir,Frostbells,Sheet02-B2,27.1,32.0,-445.949,-35.00,world,8.898,13.580,8.898,Static decorative,23,23,123
+Biome05-031,Biome05.Scenery.23_Ice Needles,Frostbells,Sheet02-B3,27.1,32.0,-464.966,-19.00,world,10.226,11.411,7.574,Static decorative,20,20,83
+Biome05-032,Biome05.Scenery.24_Snow Fir,Frostbells,Sheet02-B2,27.1,32.0,-487.288,-41.00,world,12.118,18.688,12.118,Static decorative,23,23,123
+Biome05-033,Biome05.Scenery.25_Snow Fir,Frostbells,Sheet02-B2,44.6,41.5,-413.067,-27.55,world,15.478,23.683,15.478,Static decorative,23,23,123
+Biome05-034,Biome05.Scenery.26_Ice Needles,Frostbells,Sheet02-B3,44.6,41.5,-435.815,-20.41,world,11.940,13.400,9.030,Static decorative,20,20,83
+Biome05-035,Biome05.Scenery.27_Snow Fir,Frostbells,Sheet02-B2,44.6,41.5,-461.782,-28.85,world,9.954,15.206,9.954,Static decorative,23,23,123
+Biome05-036,Biome05.Scenery.28_Snow Fir,Frostbells,Sheet02-B2,44.729,41.5,-486.079,-23.52,world,16.097,24.840,16.097,Static decorative,23,23,123
+Biome05-037,Biome05.TerrainTrim.Arrival,Frostbells,Hanging sign,15.95,13.4,-403.1,0.00,world,8.640,7.999,0.760,Static decorative,10,8,26
+Biome05-038,Biome05.TerrainTrim.L_Inner,Frostbells,Terrace,-20.0,30.5,-450.0,90.00,world,0.480,7.500,100.000,Static decorative,47,47,201
+Biome05-039,Biome05.TerrainTrim.L_Outer,Frostbells,Terrace,-36.0,40.0,-450.0,90.00,world,0.480,7.500,100.000,Static decorative,47,47,201
+Biome05-040,Biome05.TerrainTrim.L_Trailboard,Frostbells,High sign,-22.8,39.55,-400.19,0.00,world,7.680,3.880,0.460,Static decorative,6,6,12
+Biome05-041,Biome05.TerrainTrim.R_Inner,Frostbells,Terrace,20.0,30.5,-450.0,-90.00,world,0.480,7.500,100.000,Static decorative,46,46,197
+Biome05-042,Biome05.TerrainTrim.R_Outer,Frostbells,Terrace,36.0,40.0,-450.0,-90.00,world,0.480,7.500,100.000,Static decorative,45,45,193
+Biome05-043,Biome05.TerrainTrim.R_Trailboard,Frostbells,High sign,22.8,39.55,-400.19,0.00,world,7.680,3.880,0.460,Static decorative,6,6,12
+Biome06-001,Biome06.Accessories.01_Surveyor lamp,Amethyst Grotto,Original / Surveyor lamp,-15.33,0.0,-533.25,23.00,world,3.889,3.086,3.252,Static decorative,18,9,26
+Biome06-002,Biome06.Accessories.02_Gem courier satchel,Amethyst Grotto,Original / Gem courier satchel,-15.616,0.0,-552.037,40.00,world,4.019,2.731,3.019,Static decorative,19,13,61
+Biome06-003,Biome06.Accessories.03_Grotto fern,Amethyst Grotto,Original / Grotto fern,-15.355,0.0,-576.25,17.00,world,4.692,3.624,3.390,Static decorative,18,17,49
+Biome06-004,Biome06.Accessories.04_Surveyor lamp,Amethyst Grotto,Original / Surveyor lamp,-15.33,0.0,-592.25,34.00,world,4.880,3.820,4.478,Static decorative,18,10,40
+Biome06-005,Biome06.Accessories.05_Surveyor lamp,Amethyst Grotto,Original / Surveyor lamp,-23.72,32.0,-507.75,29.00,world,4.961,3.890,4.370,Static decorative,18,10,40
+Biome06-006,Biome06.Accessories.06_Gem courier satchel,Amethyst Grotto,Original / Gem courier satchel,-24.089,32.0,-539.051,46.00,world,5.003,3.443,3.945,Static decorative,19,16,71
+Biome06-007,Biome06.Accessories.07_Surveyor lamp,Amethyst Grotto,Original / Surveyor lamp,-31.54,32.0,-582.5,40.00,world,6.101,4.815,5.870,Static decorative,18,10,48
+Biome06-008,Biome06.Accessories.08_Surveyor lamp,Amethyst Grotto,Original / Surveyor lamp,15.33,0.0,-508.0,-46.00,world,5.052,4.065,5.091,Static decorative,18,10,44
+Biome06-009,Biome06.Accessories.09_Gem courier satchel,Amethyst Grotto,Original / Gem courier satchel,15.376,0.0,-526.267,-23.00,world,3.003,2.531,3.206,Static decorative,19,13,57
+Biome06-010,Biome06.Accessories.10_Grotto fern,Amethyst Grotto,Original / Grotto fern,15.33,0.0,-544.682,-40.00,world,4.109,3.376,4.260,Static decorative,18,17,45
+Biome06-011,Biome06.Accessories.11_Surveyor lamp,Amethyst Grotto,Original / Surveyor lamp,15.33,0.0,-566.75,-17.00,world,4.402,3.576,3.477,Static decorative,18,10,36
+Biome06-012,Biome06.Accessories.12_Gem courier satchel,Amethyst Grotto,Original / Gem courier satchel,15.382,0.0,-582.338,-34.00,world,3.713,3.133,4.347,Static decorative,19,14,63
+Biome06-013,Biome06.Accessories.13_Gem courier satchel,Amethyst Grotto,Original / Gem courier satchel,23.775,32.0,-526.342,-29.00,world,3.800,3.190,4.271,Static decorative,19,14,63
+Biome06-014,Biome06.Accessories.14_Grotto fern,Amethyst Grotto,Original / Grotto fern,23.72,32.0,-541.934,-46.00,world,5.081,4.255,5.532,Static decorative,18,17,81
+Biome06-015,Biome06.Accessories.15_Gem courier satchel,Amethyst Grotto,Original / Gem courier satchel,23.782,32.0,-595.176,-40.00,world,4.604,3.949,5.655,Static decorative,19,18,81
+Biome06-016,Biome06.Accessories.16_Grotto fern,Amethyst Grotto,Original / Grotto fern,40.1,41.5,-522.444,-52.00,world,6.108,5.275,6.986,Static decorative,18,18,83
+Biome06-017,Biome06.Accessories.17_Surveyor lamp,Amethyst Grotto,Original / Surveyor lamp,45.21,41.5,-549.0,-29.00,world,7.125,5.587,6.276,Static decorative,18,10,54
+Biome06-018,Biome06.Features.Vault -1 1,Amethyst Grotto,Detail 6,-20.0,0.0,-522.0,90.00,world,2.790,17.892,8.940,Static decorative,14,14,68
+Biome06-019,Biome06.Features.Vault -1 2,Amethyst Grotto,Detail 6,-20.0,0.0,-555.0,90.00,world,2.790,19.892,8.940,Static decorative,14,12,52
+Biome06-020,Biome06.Features.Vault -1 3,Amethyst Grotto,Detail 6,-20.0,0.0,-583.0,90.00,world,2.790,17.892,8.940,Static decorative,14,14,68
+Biome06-021,Biome06.Features.Vault 1 1,Amethyst Grotto,Detail 6,20.0,0.0,-513.0,-90.00,world,2.790,17.892,8.940,Static decorative,14,14,68
+Biome06-022,Biome06.Features.Vault 1 2,Amethyst Grotto,Detail 6,20.0,0.0,-546.0,-90.00,world,2.790,19.892,8.940,Static decorative,14,14,64
+Biome06-023,Biome06.Features.Vault 1 3,Amethyst Grotto,Detail 6,20.0,0.0,-574.0,-90.00,world,2.790,17.892,8.940,Static decorative,14,14,65
+Biome06-024,Biome06.Features.Vault 1 4,Amethyst Grotto,Detail 6,20.0,0.0,-589.0,-90.00,world,2.790,19.892,8.940,Static decorative,14,14,68
+Biome06-025,Biome06.Landmark,Amethyst Grotto,Sheet03-A1,27.579,32.0,-559.0,-11.00,world,15.750,24.141,13.302,Static decorative,79,77,389
+Biome06-026,Biome06.Scenery.01_Chiming bellflowers,Amethyst Grotto,Original / bloom,-16.092,0.0,-511.0,20.00,world,6.800,9.489,5.544,Static decorative,45,42,195
+Biome06-027,Biome06.Scenery.02_Amethyst Fan,Amethyst Grotto,Sheet03-A2,-16.804,0.0,-523.611,66.00,world,6.238,12.466,9.505,Static decorative,20,20,83
+Biome06-028,Biome06.Scenery.03_Prospectors shelter,Amethyst Grotto,Original / mine,-15.927,0.0,-539.274,26.00,world,6.800,6.029,6.616,Static decorative,46,36,140
+Biome06-029,Biome06.Scenery.04_Crystal wisteria,Amethyst Grotto,Sheet10-A1,-16.086,0.0,-571.0,15.00,world,6.800,9.260,5.324,Static decorative,55,55,300
+Biome06-030,Biome06.Scenery.05_Lantern Caps,Amethyst Grotto,Sheet03-A3,-17.1,0.0,-586.993,51.00,world,4.448,4.644,4.659,Static decorative,19,17,72
+Biome06-031,Biome06.Scenery.06_Crystal wisteria,Amethyst Grotto,Sheet10-A1,-27.7,32.0,-518.12,49.00,world,12.307,17.796,12.900,Static decorative,55,55,300
+Biome06-032,Biome06.Scenery.07_Lantern Caps,Amethyst Grotto,Sheet03-A3,-27.1,32.0,-529.516,18.00,world,7.249,7.102,5.987,Static decorative,19,19,82
+Biome06-033,Biome06.Scenery.08_Prospectors shelter,Amethyst Grotto,Original / mine,-27.7,32.0,-549.07,37.00,world,13.045,11.133,12.900,Static decorative,46,44,182
+Biome06-034,Biome06.Scenery.09_Chiming bellflowers,Amethyst Grotto,Original / bloom,-27.7,32.0,-566.606,45.00,world,12.128,17.851,12.900,Static decorative,45,45,240
+Biome06-035,Biome06.Scenery.10_Amethyst Fan,Amethyst Grotto,Sheet03-A2,-27.1,32.0,-589.913,41.00,world,8.378,12.799,7.508,Static decorative,20,20,83
+Biome06-036,Biome06.Scenery.11_Chiming bellflowers,Amethyst Grotto,Original / bloom,-44.75,41.5,-513.176,42.00,world,14.143,20.648,14.720,Static decorative,45,45,240
+Biome06-037,Biome06.Scenery.12_Crystal wisteria,Amethyst Grotto,Sheet10-A1,-45.103,41.5,-536.715,40.00,world,15.613,21.444,14.720,Static decorative,55,55,300
+Biome06-038,Biome06.Scenery.13_Amethyst Fan,Amethyst Grotto,Sheet03-A2,-44.6,41.5,-560.409,42.73,world,12.295,19.206,11.518,Static decorative,20,20,83
+Biome06-039,Biome06.Scenery.14_Crystal wisteria,Amethyst Grotto,Sheet10-A1,-45.358,41.5,-587.105,37.00,world,16.182,21.977,14.720,Static decorative,55,55,300
+Biome06-040,Biome06.Scenery.15_Lantern Caps,Amethyst Grotto,Sheet03-A3,17.1,0.0,-514.0,-37.00,world,4.930,4.917,4.651,Static decorative,19,17,72
+Biome06-041,Biome06.Scenery.16_Crystal wisteria,Amethyst Grotto,Sheet10-A1,16.23,0.0,-535.204,-34.00,world,6.800,9.158,5.989,Static decorative,55,55,300
+Biome06-042,Biome06.Scenery.17_Lantern Caps,Amethyst Grotto,Sheet03-A3,16.95,0.0,-551.325,-34.00,world,6.141,6.146,5.696,Static decorative,19,17,72
+Biome06-043,Biome06.Scenery.18_Chiming bellflowers,Amethyst Grotto,Original / bloom,16.508,0.0,-562.0,-13.00,world,6.800,9.378,4.787,Static decorative,45,42,195
+Biome06-044,Biome06.Scenery.19_Lantern Caps,Amethyst Grotto,Sheet03-A3,17.1,0.0,-577.037,-51.00,world,4.560,4.644,4.664,Static decorative,19,17,72
+Biome06-045,Biome06.Scenery.20_Prospectors shelter,Amethyst Grotto,Original / mine,15.934,0.0,-595.0,-19.00,world,6.800,6.307,6.541,Static decorative,46,36,140
+Biome06-046,Biome06.Scenery.21_Prospectors shelter,Amethyst Grotto,Original / mine,27.7,32.0,-516.648,-36.00,world,13.064,11.170,12.900,Static decorative,46,44,182
+Biome06-047,Biome06.Scenery.22_Lantern Caps,Amethyst Grotto,Sheet03-A3,27.1,32.0,-532.483,-18.00,world,7.249,7.102,5.735,Static decorative,19,19,82
+Biome06-048,Biome06.Scenery.23_Crystal wisteria,Amethyst Grotto,Sheet10-A1,27.805,32.0,-576.466,-42.00,world,13.363,18.522,12.900,Static decorative,55,55,300
+Biome06-049,Biome06.Scenery.24_Amethyst Fan,Amethyst Grotto,Sheet03-A2,27.1,32.0,-587.399,-41.00,world,8.378,12.799,7.465,Static decorative,20,20,83
+Biome06-050,Biome06.Scenery.25_Crystal wisteria,Amethyst Grotto,Sheet10-A1,45.187,41.5,-511.353,-39.00,world,15.800,21.612,14.720,Static decorative,55,55,300
+Biome06-051,Biome06.Scenery.26_Amethyst Fan,Amethyst Grotto,Sheet03-A2,44.6,41.5,-534.559,-37.46,world,13.683,20.060,11.215,Static decorative,20,20,83
+Biome06-052,Biome06.Scenery.27_Chiming bellflowers,Amethyst Grotto,Original / bloom,46.418,41.5,-560.948,-18.00,world,16.578,23.015,12.636,Static decorative,45,45,240
+Biome06-053,Biome06.Scenery.28_Prospectors shelter,Amethyst Grotto,Original / mine,44.75,41.5,-582.155,-44.00,world,14.740,12.521,14.720,Static decorative,46,44,193
+Biome06-054,Biome06.Skyline.Hanging gardens,Amethyst Grotto,Original / singing crystal vault,0.0,0.0,-552.0,0.00,world,44.266,23.127,49.783,Static decorative,165,150,782
+Biome06-055,Biome06.TerrainTrim.Arrival,Amethyst Grotto,Hanging sign,-15.95,13.4,-503.1,0.00,world,8.640,7.999,0.760,Static decorative,10,8,26
+Biome06-056,Biome06.TerrainTrim.L_Inner,Amethyst Grotto,Terrace,-20.0,30.5,-550.0,90.00,world,0.480,7.500,100.000,Static decorative,46,46,195
+Biome06-057,Biome06.TerrainTrim.L_Outer,Amethyst Grotto,Terrace,-36.0,40.0,-550.0,90.00,world,0.480,7.500,100.000,Static decorative,45,45,193
+Biome06-058,Biome06.TerrainTrim.L_Trailboard,Amethyst Grotto,High sign,-22.8,39.55,-500.19,0.00,world,7.680,3.880,0.460,Static decorative,6,6,12
+Biome06-059,Biome06.TerrainTrim.R_Inner,Amethyst Grotto,Terrace,20.0,30.5,-550.0,-90.00,world,0.480,7.500,100.000,Static decorative,46,45,191
+Biome06-060,Biome06.TerrainTrim.R_Outer,Amethyst Grotto,Terrace,36.0,40.0,-550.0,-90.00,world,0.480,7.500,100.000,Static decorative,48,48,205
+Biome06-061,Biome06.TerrainTrim.R_Trailboard,Amethyst Grotto,High sign,22.8,39.55,-500.19,0.00,world,7.680,3.880,0.460,Static decorative,6,6,12
+Biome07-001,Biome07.Accessories.01_Magma hatchling,Cinder Peak,Original / Magma hatchling,-15.185,0.0,-651.743,49.00,world,4.823,4.133,4.766,Static decorative,24,17,94
+Biome07-002,Biome07.Accessories.02_Magma hatchling,Cinder Peak,Original / Magma hatchling,-23.447,32.0,-638.953,15.00,world,5.894,5.209,6.176,Static decorative,24,17,94
+Biome07-003,Biome07.Accessories.03_Caldera kettle,Cinder Peak,Original / Caldera kettle,-23.72,32.0,-669.5,32.00,world,4.067,3.832,4.068,Static decorative,22,17,77
+Biome07-004,Biome07.Accessories.04_Caldera kettle,Cinder Peak,Original / Caldera kettle,-40.1,41.5,-655.25,38.00,world,4.994,4.750,4.994,Static decorative,22,17,81
+Biome07-005,Biome07.Accessories.05_Magma hatchling,Cinder Peak,Original / Magma hatchling,15.142,0.0,-675.858,-43.00,world,3.924,3.386,3.948,Static decorative,24,17,88
+Biome07-006,Biome07.Accessories.06_Caldera kettle,Cinder Peak,Original / Caldera kettle,15.33,0.0,-696.25,-20.00,world,3.729,3.522,3.729,Static decorative,22,17,77
+Biome07-007,Biome07.Accessories.07_Caldera kettle,Cinder Peak,Original / Caldera kettle,23.72,32.0,-636.0,-15.00,world,5.362,5.047,5.362,Static decorative,22,19,89
+Biome07-008,Biome07.Accessories.08_Smelter haul,Cinder Peak,Original / Smelter haul,23.72,32.0,-671.75,-32.00,world,5.519,2.832,5.114,Static decorative,23,17,70
+Biome07-009,Biome07.Accessories.09_Magma hatchling,Cinder Peak,Original / Magma hatchling,23.57,32.0,-694.484,-49.00,world,4.981,4.268,4.922,Static decorative,24,17,94
+Biome07-010,Biome07.Accessories.10_Smelter haul,Cinder Peak,Original / Smelter haul,14.32,-0.0,-633.0,-26.00,world,3.060,1.589,2.731,Static decorative,23,15,24
+Biome07-011,Biome07.Accessories.11_Magma hatchling,Cinder Peak,Original / Magma hatchling,14.285,0.0,-686.974,-12.00,world,2.912,2.576,3.060,Static decorative,24,15,72
+Biome07-012,Biome07.Features.Fire vein 1,Cinder Peak,Detail 7,20.0,19.0,-677.0,-90.00,world,0.770,2.908,10.927,Static decorative,14,7,42
+Biome07-013,Biome07.Features.Fire vein 2,Cinder Peak,Detail 7,-20.0,22.0,-656.0,90.00,world,0.770,2.908,10.927,Static decorative,14,7,42
+Biome07-014,Biome07.Features.Fire vein 3,Cinder Peak,Detail 7,20.0,16.0,-611.0,-90.00,world,0.770,2.908,10.927,Static decorative,14,7,42
+Biome07-015,Biome07.Features.Fire vein 4,Cinder Peak,Detail 7,-20.0,19.0,-617.0,90.00,world,0.770,2.908,10.927,Static decorative,14,7,42
+Biome07-016,Biome07.Features.Magma spill 1,Cinder Peak,Detail 7,-20.0,0.0,-632.0,90.00,world,4.689,33.390,13.981,Static decorative,49,41,162
+Biome07-017,Biome07.Features.Magma spill 2,Cinder Peak,Detail 7,20.0,0.0,-625.0,-90.00,world,4.700,33.390,12.221,Static decorative,49,38,166
+Biome07-018,Biome07.Features.Magma spill 3,Cinder Peak,Detail 7,20.0,0.0,-652.0,-90.00,world,4.715,33.390,14.545,Static decorative,49,49,212
+Biome07-019,Biome07.Features.Magma spill 4,Cinder Peak,Detail 7,-20.0,0.0,-682.0,90.00,world,4.765,33.390,13.559,Static decorative,49,44,182
+Biome07-020,Biome07.Landmark,Cinder Peak,Sheet03-B1,-27.759,32.142,-659.0,11.00,world,15.750,29.275,15.806,Static decorative,93,93,417
+Biome07-021,Biome07.Scenery.01_Cinder Snag,Cinder Peak,Sheet03-B2,-16.79,0.0,-609.12,72.00,world,6.389,15.183,12.145,Static decorative,25,25,120
+Biome07-022,Biome07.Scenery.02_Derailed ore cart,Cinder Peak,Sheet07-B2,-16.05,0.0,-620.822,49.00,world,6.264,4.385,7.200,Static decorative,44,33,150
+Biome07-023,Biome07.Scenery.03_Basalt smelter,Cinder Peak,Sheet07-B3,-15.96,0.0,-644.0,38.00,world,6.800,7.827,6.679,Static decorative,37,26,89
+Biome07-024,Biome07.Scenery.04_Cinder Snag,Cinder Peak,Sheet03-B2,-17.1,0.0,-660.56,83.00,world,5.564,15.183,12.506,Static decorative,25,25,120
+Biome07-025,Biome07.Scenery.05_Caldera arch,Cinder Peak,Sheet07-B1,-15.964,0.0,-671.5,17.00,world,6.800,7.558,5.630,Static decorative,33,26,110
+Biome07-026,Biome07.Scenery.06_Cinder Snag,Cinder Peak,Sheet03-B2,-17.1,0.0,-693.0,57.00,world,5.264,10.329,7.445,Static decorative,25,21,116
+Biome07-027,Biome07.Scenery.07_Basalt smelter,Cinder Peak,Sheet07-B3,-27.7,32.0,-613.0,32.00,world,13.344,15.525,12.900,Static decorative,37,32,130
+Biome07-028,Biome07.Scenery.08_Cinder Snag,Cinder Peak,Sheet03-B2,-27.1,32.0,-629.0,44.00,world,7.360,11.449,7.035,Static decorative,25,21,116
+Biome07-029,Biome07.Scenery.09_Derailed ore cart,Cinder Peak,Sheet07-B2,-27.7,32.0,-679.52,20.00,world,12.934,8.603,12.900,Static decorative,44,40,184
+Biome07-030,Biome07.Scenery.10_Cinder Snag,Cinder Peak,Sheet03-B2,-27.1,32.0,-692.0,29.00,world,8.460,11.201,5.405,Static decorative,25,21,116
+Biome07-031,Biome07.Scenery.11_Caldera arch,Cinder Peak,Sheet07-B1,-44.75,41.5,-609.253,45.00,world,14.720,15.806,14.720,Static decorative,33,31,136
+Biome07-032,Biome07.Scenery.12_Derailed ore cart,Cinder Peak,Sheet07-B2,-44.75,41.5,-627.531,34.00,world,14.043,9.267,14.720,Static decorative,44,40,184
+Biome07-033,Biome07.Scenery.13_Cinder Snag,Cinder Peak,Sheet03-B2,-44.6,41.5,-645.0,42.00,world,12.413,18.792,11.184,Static decorative,25,25,120
+Biome07-034,Biome07.Scenery.14_Basalt smelter,Cinder Peak,Sheet07-B3,-44.75,41.5,-666.0,40.00,world,14.910,17.144,14.720,Static decorative,37,37,140
+Biome07-035,Biome07.Scenery.15_Cinder Snag,Cinder Peak,Sheet03-B2,-44.6,41.5,-687.0,56.00,world,8.881,17.050,12.171,Static decorative,25,25,120
+Biome07-036,Biome07.Scenery.16_Derailed ore cart,Cinder Peak,Sheet07-B2,16.139,0.0,-606.554,-28.00,world,6.800,4.257,5.559,Static decorative,44,33,140
+Biome07-037,Biome07.Scenery.17_Lava Columns,Cinder Peak,Sheet03-B3,17.021,0.0,-614.4,-81.00,world,5.078,7.910,6.446,Static decorative,19,14,47
+Biome07-038,Biome07.Scenery.18_Caldera arch,Cinder Peak,Sheet07-B1,15.959,0.0,-638.0,-16.00,world,6.800,7.602,5.584,Static decorative,33,27,112
+Biome07-039,Biome07.Scenery.19_Lava Columns,Cinder Peak,Sheet03-B3,16.199,0.0,-665.0,-52.00,world,6.968,8.763,7.360,Static decorative,19,14,47
+Biome07-040,Biome07.Scenery.20_Basalt smelter,Cinder Peak,Sheet07-B3,15.96,0.0,-682.0,-31.00,world,6.800,7.934,6.556,Static decorative,37,26,89
+Biome07-041,Biome07.Scenery.21_Lava Columns,Cinder Peak,Sheet03-B3,17.1,0.0,-692.0,-26.00,world,3.616,4.188,3.079,Static decorative,19,14,47
+Biome07-042,Biome07.Scenery.22_Caldera arch,Cinder Peak,Sheet07-B1,27.7,32.0,-614.207,-47.00,world,12.741,13.775,12.900,Static decorative,33,31,120
+Biome07-043,Biome07.Scenery.23_Lava Columns,Cinder Peak,Sheet03-B3,27.1,32.0,-628.0,-44.00,world,4.893,5.894,4.865,Static decorative,19,14,47
+Biome07-044,Biome07.Scenery.24_Derailed ore cart,Cinder Peak,Sheet07-B2,28.33,32.0,-647.154,-16.00,world,15.130,10.152,11.854,Static decorative,44,44,188
+Biome07-045,Biome07.Scenery.25_Lava Columns,Cinder Peak,Sheet03-B3,27.1,32.0,-665.0,-29.00,world,7.637,8.841,6.679,Static decorative,19,14,47
+Biome07-046,Biome07.Scenery.26_Basalt smelter,Cinder Peak,Sheet07-B3,27.7,32.0,-685.0,-22.00,world,13.729,16.674,12.900,Static decorative,37,37,140
+Biome07-047,Biome07.Scenery.27_Cinder Snag,Cinder Peak,Sheet03-B2,44.6,41.5,-613.0,-28.00,world,9.005,11.964,5.536,Static decorative,25,21,116
+Biome07-048,Biome07.Scenery.28_Basalt smelter,Cinder Peak,Sheet07-B3,44.75,41.5,-627.0,-19.00,world,15.812,19.580,14.720,Static decorative,37,37,160
+Biome07-049,Biome07.Scenery.29_Caldera arch,Cinder Peak,Sheet07-B1,44.98,41.5,-647.151,-18.00,world,16.780,18.549,14.003,Static decorative,33,31,140
+Biome07-050,Biome07.Scenery.30_Lava Columns,Cinder Peak,Sheet03-B3,44.6,41.5,-670.0,-49.00,world,11.379,14.114,11.805,Static decorative,19,19,87
+Biome07-051,Biome07.Scenery.31_Caldera arch,Cinder Peak,Sheet07-B1,44.947,41.5,-687.01,-15.00,world,16.780,18.876,13.667,Static decorative,33,31,140
+Biome07-052,Biome07.Skyline.Fumarole field,Cinder Peak,Original / airborne cinders,0.0,0.0,-650.0,0.00,world,37.302,20.284,66.581,Static decorative,40,25,150
+Biome07-053,Biome07.TerrainTrim.Arrival,Cinder Peak,Hanging sign,15.95,13.4,-603.1,0.00,world,8.640,7.999,0.760,Static decorative,10,8,26
+Biome07-054,Biome07.TerrainTrim.L_Inner,Cinder Peak,Terrace,-20.0,30.5,-650.0,90.00,world,0.480,9.500,100.000,Static decorative,55,50,208
+Biome07-055,Biome07.TerrainTrim.L_Outer,Cinder Peak,Terrace,-36.0,40.0,-650.0,90.00,world,0.480,9.500,100.000,Static decorative,52,52,220
+Biome07-056,Biome07.TerrainTrim.L_Trailboard,Cinder Peak,High sign,-22.8,39.55,-600.19,0.00,world,7.680,3.880,0.460,Static decorative,6,6,12
+Biome07-057,Biome07.TerrainTrim.R_Inner,Cinder Peak,Terrace,20.0,30.5,-650.0,-90.00,world,0.480,7.500,100.000,Static decorative,51,42,177
+Biome07-058,Biome07.TerrainTrim.R_Outer,Cinder Peak,Terrace,36.0,40.0,-650.0,-90.00,world,0.480,9.500,100.000,Static decorative,53,53,221
+Biome07-059,Biome07.TerrainTrim.R_Trailboard,Cinder Peak,High sign,22.8,39.55,-600.19,0.00,world,7.680,3.880,0.460,Static decorative,6,6,12
+Biome08-001,Biome08.Accessories.01_Treasury standard,Ember Keep,Original / Treasury standard,-15.202,0.0,-735.369,41.00,world,3.454,3.597,4.290,Static decorative,18,16,54
+Biome08-002,Biome08.Accessories.02_Tavern barrel,Ember Keep,Original / Tavern barrel,-15.503,0.0,-748.277,18.00,world,4.528,3.668,3.418,Static decorative,21,18,42
+Biome08-003,Biome08.Accessories.03_Tavern barrel,Ember Keep,Original / Tavern barrel,-23.896,32.0,-736.091,24.00,world,5.825,4.623,4.499,Static decorative,21,18,42
+Biome08-004,Biome08.Accessories.04_Ember hound,Ember Keep,Original / Ember hound,-23.703,32.0,-772.302,41.00,world,4.756,5.045,5.527,Static decorative,23,19,83
+Biome08-005,Biome08.Accessories.05_Ember hound,Ember Keep,Original / Ember hound,-40.153,41.5,-756.466,47.00,world,6.140,6.254,6.561,Static decorative,23,21,87
+Biome08-006,Biome08.Accessories.06_Treasury standard,Ember Keep,Original / Treasury standard,15.24,0.0,-705.025,-24.00,world,3.945,3.333,2.792,Static decorative,18,16,54
+Biome08-007,Biome08.Accessories.07_Tavern barrel,Ember Keep,Original / Tavern barrel,15.396,0.0,-725.988,-41.00,world,3.832,3.416,4.157,Static decorative,21,16,38
+Biome08-008,Biome08.Accessories.08_Treasury standard,Ember Keep,Original / Treasury standard,15.198,0.0,-769.702,-35.00,world,5.017,4.126,3.767,Static decorative,18,16,54
+Biome08-009,Biome08.Accessories.09_Ember hound,Ember Keep,Original / Ember hound,23.533,32.0,-742.071,-24.00,world,4.122,4.721,5.158,Static decorative,23,19,83
+Biome08-010,Biome08.Accessories.10_Treasury standard,Ember Keep,Original / Treasury standard,31.362,32.0,-769.385,-41.00,world,6.318,5.200,4.889,Static decorative,18,16,58
+Biome08-011,Biome08.Accessories.11_Ember hound,Ember Keep,Original / Ember hound,-14.32,0.0,-720.946,24.00,world,2.161,2.629,3.060,Static decorative,23,16,63
+Biome08-012,Biome08.Accessories.12_Treasury standard,Ember Keep,Original / Treasury standard,-14.32,0.0,-782.892,27.00,world,2.648,2.786,3.060,Static decorative,18,16,38
+Biome08-013,Biome08.Accessories.13_Ember hound,Ember Keep,Original / Ember hound,14.218,0.0,-754.0,-51.00,world,3.060,2.761,2.560,Static decorative,23,18,75
+Biome08-014,Biome08.Accessories.14_Tavern barrel,Ember Keep,Original / Tavern barrel,14.257,0.0,-787.0,-22.00,world,3.060,2.602,2.678,Static decorative,21,16,38
+Biome08-015,Biome08.Features.Crown span,Ember Keep,Detail 8,0.0,0.0,-754.0,0.00,world,35.900,10.665,4.590,Static decorative,37,37,199
+Biome08-016,Biome08.Features.Rampart 1 -1,Ember Keep,Detail 8,-20.0,0.0,-720.0,90.00,world,3.830,24.895,6.190,Static decorative,20,19,75
+Biome08-017,Biome08.Features.Rampart 1 1,Ember Keep,Detail 8,20.0,0.0,-720.0,-90.00,world,3.830,24.895,6.190,Static decorative,20,19,75
+Biome08-018,Biome08.Features.Rampart 2 -1,Ember Keep,Detail 8,-20.0,0.0,-754.0,90.00,world,3.830,24.895,6.190,Static decorative,20,19,75
+Biome08-019,Biome08.Features.Rampart 2 1,Ember Keep,Detail 8,20.0,0.0,-754.0,-90.00,world,3.830,24.895,6.190,Static decorative,20,19,75
+Biome08-020,Biome08.Features.Rampart 3 -1,Ember Keep,Detail 8,-20.0,0.0,-785.0,90.00,world,3.830,24.895,6.190,Static decorative,20,19,75
+Biome08-021,Biome08.Features.Rampart 3 1,Ember Keep,Detail 8,20.0,0.0,-785.0,-90.00,world,3.830,24.895,6.190,Static decorative,20,19,75
+Biome08-022,Biome08.Features.War silk -1 37,Ember Keep,Detail 8,-20.0,20.62,-740.6,90.00,world,0.982,10.680,6.970,Static decorative,6,4,20
+Biome08-023,Biome08.Features.War silk -1 72,Ember Keep,Detail 8,-20.0,19.4,-773.7,90.00,world,0.993,10.806,7.052,Static decorative,6,4,20
+Biome08-024,Biome08.Features.War silk 1 37,Ember Keep,Detail 8,20.0,20.62,-740.6,-90.00,world,0.982,10.680,6.970,Static decorative,6,4,20
+Biome08-025,Biome08.Features.War silk 1 72,Ember Keep,Detail 8,20.0,19.4,-773.7,-90.00,world,0.993,10.806,7.052,Static decorative,6,4,20
+Biome08-026,Biome08.Landmark,Ember Keep,Sheet04-A1,27.725,32.032,-759.0,-11.00,world,15.750,28.225,14.124,Static decorative,77,70,341
+Biome08-027,Biome08.Scenery.01_Horned sentinel,Ember Keep,Original / sentinel,-15.96,0.0,-710.0,44.00,world,6.800,9.297,6.776,Static decorative,57,53,221
+Biome08-028,Biome08.Scenery.02_Portcullis,Ember Keep,Sheet09-A2,-15.96,0.0,-730.0,15.00,world,6.800,8.629,4.504,Static decorative,53,30,130
+Biome08-029,Biome08.Scenery.03_Brazier,Ember Keep,Sheet04-A3,-17.1,0.0,-742.0,52.00,world,4.119,6.109,4.119,Static decorative,15,15,64
+Biome08-030,Biome08.Scenery.04_Crimson watchtower,Ember Keep,Sheet09-A1,-15.96,0.0,-764.0,40.00,world,6.800,8.507,6.800,Static decorative,42,33,87
+Biome08-031,Biome08.Scenery.05_Brazier,Ember Keep,Sheet04-A3,-16.279,0.0,-776.0,32.00,world,6.562,9.915,6.562,Static decorative,15,15,80
+Biome08-032,Biome08.Scenery.06_Thorn Tree,Ember Keep,Sheet04-A2,-17.1,0.0,-794.209,82.00,world,4.626,11.829,10.342,Static decorative,28,24,129
+Biome08-033,Biome08.Scenery.07_Crimson watchtower,Ember Keep,Sheet09-A1,-27.7,32.0,-714.0,17.00,world,12.900,18.209,12.900,Static decorative,42,42,124
+Biome08-034,Biome08.Scenery.08_Brazier,Ember Keep,Sheet04-A3,-27.1,32.0,-728.0,51.00,world,5.141,7.611,5.141,Static decorative,15,15,76
+Biome08-035,Biome08.Scenery.09_Horned sentinel,Ember Keep,Original / sentinel,-27.7,32.0,-746.0,32.00,world,13.864,18.562,12.900,Static decorative,57,55,299
+Biome08-036,Biome08.Scenery.10_Brazier,Ember Keep,Sheet04-A3,-27.1,32.0,-765.0,36.00,world,7.659,11.417,7.659,Static decorative,15,15,80
+Biome08-037,Biome08.Scenery.11_Portcullis,Ember Keep,Sheet09-A2,-28.035,32.0,-785.0,20.00,world,15.130,18.961,10.865,Static decorative,53,43,215
+Biome08-038,Biome08.Scenery.12_Thorn Tree,Ember Keep,Sheet04-A2,-44.6,41.5,-711.0,29.00,world,10.340,11.855,7.716,Static decorative,28,24,129
+Biome08-039,Biome08.Scenery.13_Crimson watchtower,Ember Keep,Sheet09-A1,-44.75,41.5,-726.0,45.00,world,14.720,18.346,14.720,Static decorative,42,42,124
+Biome08-040,Biome08.Scenery.14_Thorn Tree,Ember Keep,Sheet04-A2,-44.6,41.5,-744.0,45.00,world,10.276,12.972,10.276,Static decorative,28,24,129
+Biome08-041,Biome08.Scenery.15_Horned sentinel,Ember Keep,Original / sentinel,-44.617,41.5,-768.0,23.00,world,16.719,22.664,14.720,Static decorative,57,55,303
+Biome08-042,Biome08.Scenery.16_Thorn Tree,Ember Keep,Sheet04-A2,-44.6,41.5,-786.0,61.00,world,13.339,20.495,17.875,Static decorative,28,28,133
+Biome08-043,Biome08.Scenery.17_Brazier,Ember Keep,Sheet04-A3,16.464,0.0,-710.0,-18.00,world,6.193,8.913,5.394,Static decorative,15,15,76
+Biome08-044,Biome08.Scenery.18_Crimson watchtower,Ember Keep,Sheet09-A1,15.96,0.0,-733.0,-19.00,world,6.800,9.429,6.800,Static decorative,42,33,91
+Biome08-045,Biome08.Scenery.19_Brazier,Ember Keep,Sheet04-A3,17.1,0.0,-744.0,-24.00,world,4.608,6.810,4.318,Static decorative,15,15,72
+Biome08-046,Biome08.Scenery.20_Portcullis,Ember Keep,Sheet09-A2,15.96,0.0,-764.0,-25.00,world,6.800,8.481,5.256,Static decorative,53,30,130
+Biome08-047,Biome08.Scenery.21_Brazier,Ember Keep,Sheet04-A3,16.279,0.0,-776.0,-32.00,world,6.562,9.915,6.562,Static decorative,15,15,80
+Biome08-048,Biome08.Scenery.22_Horned sentinel,Ember Keep,Original / sentinel,15.867,0.0,-794.1,-31.00,world,6.800,9.106,6.290,Static decorative,57,47,203
+Biome08-049,Biome08.Scenery.23_Portcullis,Ember Keep,Sheet09-A2,27.7,32.0,-713.0,-39.00,world,13.891,17.808,12.900,Static decorative,53,43,215
+Biome08-050,Biome08.Scenery.24_Thorn Tree,Ember Keep,Sheet04-A2,27.1,32.0,-729.0,-51.00,world,9.439,12.655,10.501,Static decorative,28,24,129
+Biome08-051,Biome08.Scenery.25_Crimson watchtower,Ember Keep,Sheet09-A1,27.7,32.0,-779.0,-27.00,world,12.900,16.905,12.900,Static decorative,42,42,124
+Biome08-052,Biome08.Scenery.26_Thorn Tree,Ember Keep,Sheet04-A2,27.1,32.0,-792.0,-36.00,world,10.464,12.379,8.909,Static decorative,28,24,129
+Biome08-053,Biome08.Scenery.27_Horned sentinel,Ember Keep,Original / sentinel,44.75,41.5,-711.0,-42.00,world,14.926,20.292,14.720,Static decorative,57,55,303
+Biome08-054,Biome08.Scenery.28_Brazier,Ember Keep,Sheet04-A3,44.6,41.5,-728.0,-37.00,world,8.555,12.719,8.555,Static decorative,15,15,80
+Biome08-055,Biome08.Scenery.29_Crimson watchtower,Ember Keep,Sheet09-A1,44.75,41.5,-748.0,-21.00,world,14.720,20.082,14.720,Static decorative,42,42,124
+Biome08-056,Biome08.Scenery.30_Brazier,Ember Keep,Sheet04-A3,44.6,41.5,-768.0,-53.00,world,10.643,15.824,10.643,Static decorative,15,15,80
+Biome08-057,Biome08.Scenery.31_Portcullis,Ember Keep,Sheet09-A2,44.96,41.5,-788.0,-27.00,world,16.780,20.934,13.337,Static decorative,53,53,229
+Biome08-058,Biome08.Skyline.Gatehouse lanterns,Ember Keep,Original / royal pendants,0.0,0.0,-754.0,0.00,world,25.030,7.834,2.600,Static decorative,26,18,74
+Biome08-059,Biome08.TerrainTrim.Arrival,Ember Keep,Hanging sign,-15.95,13.4,-703.1,0.00,world,8.640,7.999,0.760,Static decorative,10,8,26
+Biome08-060,Biome08.TerrainTrim.L_Inner,Ember Keep,Terrace,-20.0,30.5,-750.0,90.00,world,0.480,7.500,100.000,Static decorative,45,45,193
+Biome08-061,Biome08.TerrainTrim.L_Outer,Ember Keep,Terrace,-36.0,40.0,-750.0,90.00,world,0.480,7.500,100.000,Static decorative,47,47,201
+Biome08-062,Biome08.TerrainTrim.L_Trailboard,Ember Keep,High sign,-22.8,39.55,-700.19,0.00,world,7.680,3.880,0.460,Static decorative,6,6,12
+Biome08-063,Biome08.TerrainTrim.R_Inner,Ember Keep,Terrace,20.0,30.5,-750.0,-90.00,world,0.480,7.500,100.000,Static decorative,46,46,197
+Biome08-064,Biome08.TerrainTrim.R_Outer,Ember Keep,Terrace,36.0,40.0,-750.0,-90.00,world,0.480,7.500,100.000,Static decorative,47,47,202
+Biome08-065,Biome08.TerrainTrim.R_Trailboard,Ember Keep,High sign,22.8,39.55,-700.19,0.00,world,7.680,3.880,0.460,Static decorative,6,6,12
+Biome09-001,Biome09.Features.Moon rover 1,Moonbase,Detail 9,-16.07,0.0,-883.0,0.00,world,5.610,6.504,6.760,Static decorative,20,18,68
+Biome09-002,Biome09.Features.Moon rover 2,Moonbase,Detail 9,16.07,0.0,-837.0,0.00,world,5.610,6.504,6.760,Static decorative,20,18,68
+Biome09-003,Biome09.Features.Pressure lock 1,Moonbase,Detail 9,-20.0,0.0,-836.0,90.00,world,3.555,15.310,13.100,Static decorative,33,22,108
+Biome09-004,Biome09.Features.Pressure lock 2,Moonbase,Detail 9,20.0,0.0,-857.0,-90.00,world,3.555,15.310,13.100,Static decorative,33,22,108
+Biome09-005,Biome09.Features.Pressure lock 3,Moonbase,Detail 9,-20.0,0.0,-862.0,90.00,world,3.555,15.310,13.100,Static decorative,33,22,108
+Biome09-006,Biome09.Features.Pressure lock 4,Moonbase,Detail 9,20.0,0.0,-822.0,-90.00,world,3.555,15.310,13.100,Static decorative,33,22,108
+Biome09-007,Biome09.Features.Solar array 1,Moonbase,Detail 9,-31.0,32.0,-807.0,0.00,world,10.430,10.065,4.600,Static decorative,17,5,27
+Biome09-008,Biome09.Features.Solar array 2,Moonbase,Detail 9,44.0,41.5,-878.05,0.00,world,8.866,8.555,3.910,Static decorative,17,5,27
+Biome09-009,Biome09.Features.Solar array 3,Moonbase,Detail 9,-44.0,41.5,-875.25,0.00,world,8.866,8.555,3.910,Static decorative,17,5,27
+Biome09-010,Biome09.Features.Trunk line -1,Moonbase,Detail 9,-20.0,0.0,-851.0,90.00,world,1.745,7.450,94.000,Static decorative,64,44,184
+Biome09-011,Biome09.Features.Trunk line 1,Moonbase,Detail 9,20.0,0.0,-851.0,-90.00,world,1.745,7.450,94.000,Static decorative,64,44,184
+Biome09-012,Biome09.Landmark,Moonbase,Sheet04-B1,-27.725,32.0,-859.0,11.00,world,15.750,25.614,14.619,Static decorative,100,97,482
+Biome09-013,Biome09.LunarStation.Apollo survey pod,Moonbase,Sheet08-A3,2.15,32.17,-853.0,17.00,world,22.132,22.290,20.037,Static decorative,43,40,183
+Biome09-014,Biome09.LunarStation.Boot trail 1,Moonbase,Sheet08-A2,-12.98,0.0,-810.0,0.00,world,1.206,0.052,5.753,Static decorative,16,16,16
+Biome09-015,Biome09.LunarStation.Boot trail 2,Moonbase,Sheet08-A2,12.98,0.0,-873.0,0.00,world,1.206,0.052,5.753,Static decorative,16,16,16
+Biome09-016,Biome09.LunarStation.Boot trail 3,Moonbase,Sheet08-A2,-12.98,0.0,-875.12,0.00,world,1.129,0.052,2.473,Static decorative,8,8,8
+Biome09-017,Biome09.LunarStation.Boot trail 4,Moonbase,Sheet08-A2,12.98,0.0,-840.36,0.00,world,1.206,0.052,5.753,Static decorative,16,16,16
+Biome09-018,Biome09.LunarStation.Expedition marker,Moonbase,Sheet08-A3,26.0,32.0,-878.0,-47.00,world,4.855,9.884,5.115,Static decorative,7,6,31
+Biome09-019,Biome09.LunarStation.Expedition marker,Moonbase,Sheet08-A3,-17.54,0.0,-817.0,24.00,world,4.911,8.224,2.833,Static decorative,7,5,17
+Biome09-020,Biome09.LunarStation.Expedition marker,Moonbase,Sheet08-A3,-10.0,32.18,-834.0,24.00,world,5.587,9.356,3.223,Static decorative,7,6,19
+Biome09-021,Biome09.LunarStation.Impact 1,Moonbase,Sheet08-A2,-16.0,0.238,-808.0,44.00,world,6.595,3.173,7.447,Static decorative,30,29,152
+Biome09-022,Biome09.LunarStation.Impact 2,Moonbase,Sheet08-A2,16.132,0.229,-812.0,157.00,world,6.960,3.170,6.070,Static decorative,30,27,132
+Biome09-023,Biome09.LunarStation.Impact 3,Moonbase,Sheet08-A2,-16.028,0.229,-891.0,51.00,world,6.802,2.982,7.274,Static decorative,30,29,155
+Biome09-024,Biome09.LunarStation.Impact 4,Moonbase,Sheet08-A2,16.0,0.232,-879.0,-179.00,world,6.756,3.496,6.580,Static decorative,30,28,143
+Biome09-025,Biome09.LunarStation.Kepler observatory,Moonbase,Sheet08-B3,28.113,32.0,-844.0,-37.00,world,15.048,14.849,16.863,Static decorative,54,54,275
+Biome09-026,Biome09.LunarStation.Low gravity specimen,Moonbase,Sheet08-B1,15.95,0.0,-846.0,-20.00,world,5.879,7.507,5.879,Static decorative,46,37,93
+Biome09-027,Biome09.LunarStation.Mission control,Moonbase,Sheet08-B2,-16.0,0.0,-847.13,56.00,world,6.714,6.773,7.782,Static decorative,35,19,58
+Biome09-028,Biome09.LunarStation.Moonstone 1,Moonbase,Sheet08-A2,-15.63,0.389,-824.0,13.00,world,3.608,2.496,4.008,Static decorative,12,10,59
+Biome09-029,Biome09.LunarStation.Moonstone 11,Moonbase,Sheet08-A2,-44.0,42.281,-859.0,29.00,world,6.855,5.427,7.933,Static decorative,12,12,67
+Biome09-030,Biome09.LunarStation.Moonstone 12,Moonbase,Sheet08-A2,44.0,42.367,-864.0,58.00,world,7.304,5.233,9.030,Static decorative,12,12,71
+Biome09-031,Biome09.LunarStation.Moonstone 13,Moonbase,Sheet08-A2,-25.0,32.61,-840.0,87.00,world,6.079,4.406,6.031,Static decorative,12,12,67
+Biome09-032,Biome09.LunarStation.Moonstone 14,Moonbase,Sheet08-A2,27.0,32.747,-827.0,116.00,world,7.995,4.895,6.849,Static decorative,12,12,71
+Biome09-033,Biome09.LunarStation.Moonstone 15,Moonbase,Sheet08-A2,-10.0,33.055,-866.0,145.00,world,9.061,6.609,7.263,Static decorative,12,12,71
+Biome09-034,Biome09.LunarStation.Moonstone 16,Moonbase,Sheet08-A2,10.0,32.81,-829.0,174.00,world,6.220,4.601,6.037,Static decorative,12,12,67
+Biome09-035,Biome09.LunarStation.Moonstone 17,Moonbase,Sheet08-A2,11.0,32.961,-873.0,-157.00,world,6.866,5.264,7.860,Static decorative,12,12,67
+Biome09-036,Biome09.LunarStation.Moonstone 18,Moonbase,Sheet08-A2,-10.0,33.031,-826.0,-128.00,world,7.279,5.284,9.046,Static decorative,12,12,71
+Biome09-037,Biome09.LunarStation.Moonstone 19,Moonbase,Sheet08-A2,-2.0,32.803,-840.0,-99.00,world,5.952,4.100,6.198,Static decorative,12,12,67
+Biome09-038,Biome09.LunarStation.Moonstone 2,Moonbase,Sheet08-A2,-15.63,0.374,-852.91,26.00,world,3.507,2.173,4.107,Static decorative,12,10,59
+Biome09-039,Biome09.LunarStation.Moonstone 3,Moonbase,Sheet08-A2,15.63,0.364,-865.8,39.00,world,3.442,2.346,4.106,Static decorative,12,10,59
+Biome09-040,Biome09.LunarStation.Moonstone 4,Moonbase,Sheet08-A2,-15.63,0.385,-896.4,52.00,world,3.238,3.102,3.986,Static decorative,12,10,59
+Biome09-041,Biome09.LunarStation.Moonstone 5,Moonbase,Sheet08-A2,15.63,0.359,-897.0,65.00,world,3.208,2.487,3.927,Static decorative,12,10,55
+Biome09-042,Biome09.LunarStation.Regolith 1,Moonbase,Sheet08-A2,29.0,32.456,-813.0,51.00,world,12.789,6.684,13.981,Static decorative,30,29,161
+Biome09-043,Biome09.LunarStation.Regolith 2,Moonbase,Sheet08-A2,27.747,32.508,-867.0,102.00,world,14.380,7.232,14.190,Static decorative,30,29,160
+Biome09-044,Biome09.LunarStation.Regolith 3,Moonbase,Sheet08-A2,-28.525,32.433,-880.0,153.00,world,13.457,6.876,12.534,Static decorative,30,30,171
+Biome09-045,Biome09.LunarStation.Regolith 4,Moonbase,Sheet08-A2,45.0,41.971,-827.0,-156.00,world,13.157,7.314,13.613,Static decorative,30,30,168
+Biome09-046,Biome09.LunarStation.Regolith 5,Moonbase,Sheet08-A2,-45.0,41.932,-843.198,-105.00,world,12.949,6.925,14.433,Static decorative,30,30,169
+Biome09-047,Biome09.LunarStation.Regolith 6,Moonbase,Sheet08-A2,-44.0,41.937,-886.0,-54.00,world,13.574,5.809,12.331,Static decorative,30,30,170
+Biome09-048,Biome09.LunarStation.Regolith 7,Moonbase,Sheet08-A2,45.0,42.05,-892.0,-3.00,world,13.452,7.528,13.060,Static decorative,30,30,163
+Biome09-049,Biome09.LunarStation.Tranquility science hall,Moonbase,Sheet08-A1,0.0,0.0,-849.0,0.00,world,40.497,27.550,63.420,Static decorative,242,154,626
+Biome09-050,Biome09.Scenery.04_Tracking Dish,Moonbase,Sheet04-B2,-16.581,0.0,-873.0,30.00,world,6.933,8.997,6.539,Static decorative,24,24,129
+Biome09-051,Biome09.Scenery.07_Tracking Dish,Moonbase,Sheet04-B2,-27.1,32.0,-829.0,58.00,world,6.860,9.402,7.271,Static decorative,24,24,129
+Biome09-052,Biome09.Scenery.09_Tracking Dish,Moonbase,Sheet04-B2,-27.1,32.0,-892.0,43.00,world,7.119,9.197,7.057,Static decorative,24,24,129
+Biome09-053,Biome09.Scenery.10_Tracking Dish,Moonbase,Sheet04-B2,-44.6,41.5,-810.0,30.00,world,13.701,17.781,12.923,Static decorative,24,24,133
+Biome09-054,Biome09.Scenery.11_Survey Beacon,Moonbase,Sheet04-B3,-44.6,41.5,-825.0,39.00,world,8.725,10.814,8.605,Static decorative,19,17,89
+Biome09-055,Biome09.Scenery.16_Survey Beacon,Moonbase,Sheet04-B3,17.1,0.0,-830.9,-77.00,world,3.377,5.057,3.745,Static decorative,19,17,89
+Biome09-056,Biome09.Scenery.18_Survey Beacon,Moonbase,Sheet04-B3,17.1,0.0,-871.0,-35.00,world,4.894,5.835,4.515,Static decorative,19,17,89
+Biome09-057,Biome09.Scenery.19_Survey Beacon,Moonbase,Sheet04-B3,16.783,0.0,-889.0,-69.00,world,5.554,7.780,5.986,Static decorative,19,17,89
+Biome09-058,Biome09.Scenery.24_Tracking Dish,Moonbase,Sheet04-B2,27.1,32.0,-885.0,-62.00,world,8.663,11.956,9.253,Static decorative,24,24,133
+Biome09-059,Biome09.Scenery.25_Tracking Dish,Moonbase,Sheet04-B2,44.6,41.5,-812.0,-30.00,world,13.701,17.781,12.923,Static decorative,24,24,133
+Biome09-060,Biome09.Scenery.27_Tracking Dish,Moonbase,Sheet04-B2,44.6,41.5,-846.0,-48.00,world,10.868,14.205,11.011,Static decorative,24,24,133
+Biome09-061,Biome09.TerrainTrim.Arrival,Moonbase,Hanging sign,15.95,13.4,-803.1,0.00,world,8.640,7.999,0.760,Static decorative,10,8,26
+Biome09-062,Biome09.TerrainTrim.L_Inner,Moonbase,Terrace,-20.0,30.5,-850.0,90.00,world,0.480,7.500,100.000,Static decorative,27,27,127
+Biome09-063,Biome09.TerrainTrim.L_Outer,Moonbase,Terrace,-36.0,40.0,-850.0,90.00,world,0.480,7.500,100.000,Static decorative,21,21,99
+Biome09-064,Biome09.TerrainTrim.L_Trailboard,Moonbase,High sign,-22.8,39.55,-800.19,0.00,world,7.680,3.880,0.460,Static decorative,6,6,12
+Biome09-065,Biome09.TerrainTrim.R_Inner,Moonbase,Terrace,20.0,30.5,-850.0,-90.00,world,0.480,5.500,100.000,Static decorative,21,21,101
+Biome09-066,Biome09.TerrainTrim.R_Outer,Moonbase,Terrace,36.0,40.0,-850.0,-90.00,world,0.480,7.500,100.000,Static decorative,26,26,125
+Biome09-067,Biome09.TerrainTrim.R_Trailboard,Moonbase,High sign,22.8,39.55,-800.19,0.00,world,7.680,3.880,0.460,Static decorative,6,6,12
+Biome10-001,Biome10.Accessories.01_Constellation stele,The Void,Original / Constellation stele,-15.33,0.0,-915.5,42.00,world,3.981,3.425,3.886,Static decorative,19,8,40
+Biome10-002,Biome10.Accessories.02_Starbrew trio,The Void,Original / Starbrew trio,-15.33,0.0,-934.0,19.00,world,4.667,3.332,3.857,Static decorative,23,15,46
+Biome10-003,Biome10.Accessories.03_Pocket alien,The Void,Original / Pocket alien,-15.33,0.0,-952.0,36.00,world,3.566,3.935,3.381,Static decorative,21,14,58
+Biome10-004,Biome10.Accessories.04_Constellation stele,The Void,Original / Constellation stele,-15.33,0.0,-974.75,53.00,world,4.607,4.180,4.915,Static decorative,19,8,40
+Biome10-005,Biome10.Accessories.05_Starbrew trio,The Void,Original / Starbrew trio,-15.33,0.0,-992.25,30.00,world,4.160,2.876,3.747,Static decorative,23,14,42
+Biome10-006,Biome10.Accessories.06_Pocket alien,The Void,Original / Pocket alien,-23.72,32.0,-937.5,42.00,world,4.465,4.960,4.387,Static decorative,21,14,62
+Biome10-007,Biome10.Accessories.07_Starbrew trio,The Void,Original / Starbrew trio,-23.72,32.0,-977.25,36.00,world,5.252,3.625,4.938,Static decorative,23,18,61
+Biome10-008,Biome10.Accessories.08_Starbrew trio,The Void,Original / Starbrew trio,15.33,0.0,-905.75,-42.00,world,4.456,3.104,4.366,Static decorative,23,15,46
+Biome10-009,Biome10.Accessories.09_Pocket alien,The Void,Original / Pocket alien,15.321,0.0,-926.0,-19.00,world,3.370,3.683,2.715,Static decorative,21,14,58
+Biome10-010,Biome10.Accessories.10_Constellation stele,The Void,Original / Constellation stele,15.33,0.0,-943.25,-36.00,world,4.625,3.928,4.300,Static decorative,19,8,40
+Biome10-011,Biome10.Accessories.11_Starbrew trio,The Void,Original / Starbrew trio,15.33,0.0,-956.25,-53.00,world,5.192,3.788,5.485,Static decorative,23,18,73
+Biome10-012,Biome10.Accessories.12_Pocket alien,The Void,Original / Pocket alien,15.33,0.0,-986.5,-30.00,world,2.868,3.179,2.620,Static decorative,21,12,46
+Biome10-013,Biome10.Accessories.13_Pocket alien,The Void,Original / Pocket alien,23.711,32.0,-920.0,-25.00,world,4.156,4.643,3.659,Static decorative,21,14,62
+Biome10-014,Biome10.Accessories.14_Constellation stele,The Void,Original / Constellation stele,23.72,32.0,-942.0,-42.00,world,5.755,4.951,5.618,Static decorative,19,9,50
+Biome10-015,Biome10.Accessories.15_Starbrew trio,The Void,Original / Starbrew trio,31.54,32.0,-968.75,-19.00,world,6.688,4.775,5.527,Static decorative,23,21,100
+Biome10-016,Biome10.Features.Event horizon,The Void,Detail 10,0.0,0.0,-954.0,0.00,world,38.025,16.302,6.233,Static decorative,39,39,190
+Biome10-017,Biome10.Features.Orbital well 1,The Void,Detail 10,-20.0,21.36,-922.0,90.00,world,4.129,15.640,15.840,Static decorative,47,47,232
+Biome10-018,Biome10.Features.Orbital well 2,The Void,Detail 10,20.0,19.5,-938.0,-90.00,world,4.129,15.778,16.618,Static decorative,47,47,232
+Biome10-019,Biome10.Features.Orbital well 3,The Void,Detail 10,-20.0,21.36,-972.0,90.00,world,4.129,16.482,16.693,Static decorative,47,47,232
+Biome10-020,Biome10.Features.Orbital well 4,The Void,Detail 10,20.0,19.5,-985.0,-90.00,world,4.129,15.760,16.496,Static decorative,47,47,232
+Biome10-021,Biome10.Features.Stars -1,The Void,Detail 10,-20.0,0.0,-950.0,90.00,world,0.180,25.834,89.412,Static decorative,75,36,72
+Biome10-022,Biome10.Features.Stars 1,The Void,Detail 10,20.0,0.0,-950.0,-90.00,world,0.180,25.514,86.536,Static decorative,75,37,74
+Biome10-023,Biome10.Landmark,The Void,Sheet05-A1,27.725,32.0,-959.0,-11.00,world,15.750,25.479,9.644,Static decorative,86,86,448
+Biome10-024,Biome10.Scenery.01_Hourglass of stars,The Void,Original / hourglass,-15.935,0.0,-910.0,13.00,world,6.800,9.608,5.769,Static decorative,63,54,226
+Biome10-025,Biome10.Scenery.02_Orbit Cubes,The Void,Sheet05-A2,-16.515,0.0,-927.0,7.00,world,6.059,9.811,5.510,Static decorative,22,22,123
+Biome10-026,Biome10.Scenery.03_Orbiting ruins,The Void,Sheet09-A3,-15.96,0.0,-942.0,29.00,world,6.800,9.647,6.309,Static decorative,62,49,237
+Biome10-027,Biome10.Scenery.04_Orbit Cubes,The Void,Sheet05-A2,-16.107,0.0,-968.0,34.00,world,6.799,11.632,6.344,Static decorative,22,22,123
+Biome10-028,Biome10.Scenery.05_Ringed planet,The Void,Sheet09-B1,-15.96,0.0,-986.0,35.00,world,6.800,9.763,6.846,Static decorative,77,77,334
+Biome10-029,Biome10.Scenery.06_Ringed planet,The Void,Sheet09-B1,-27.7,32.0,-914.0,15.00,world,12.954,17.888,12.900,Static decorative,77,77,382
+Biome10-030,Biome10.Scenery.07_Orbiting ruins,The Void,Sheet09-A3,-27.7,32.0,-928.052,23.00,world,14.226,20.618,12.900,Static decorative,62,62,293
+Biome10-031,Biome10.Scenery.08_Orbit Cubes,The Void,Sheet05-A2,-27.1,32.0,-946.0,31.00,world,12.160,19.983,10.770,Static decorative,22,22,124
+Biome10-032,Biome10.Scenery.09_Hourglass of stars,The Void,Original / hourglass,-27.7,32.0,-965.0,38.00,world,12.274,20.696,12.140,Static decorative,63,56,302
+Biome10-033,Biome10.Scenery.10_Orbit Cubes,The Void,Sheet05-A2,-27.1,32.0,-985.0,16.00,world,10.192,16.125,8.776,Static decorative,22,22,124
+Biome10-034,Biome10.Scenery.11_Orbiting ruins,The Void,Sheet09-A3,-44.865,41.5,-909.1,17.00,world,16.780,24.855,14.675,Static decorative,62,62,293
+Biome10-035,Biome10.Scenery.12_Star Tendrils,The Void,Sheet05-A3,-44.6,41.868,-927.0,41.00,world,7.756,8.967,7.169,Static decorative,19,19,111
+Biome10-036,Biome10.Scenery.13_Ringed planet,The Void,Sheet09-B1,-44.75,41.5,-945.0,23.00,world,14.730,20.595,14.720,Static decorative,77,77,382
+Biome10-037,Biome10.Scenery.14_Star Tendrils,The Void,Sheet05-A3,-44.6,42.082,-966.0,61.00,world,10.558,14.191,13.748,Static decorative,19,19,111
+Biome10-038,Biome10.Scenery.15_Orbiting ruins,The Void,Sheet09-A3,-44.75,41.5,-987.0,48.00,world,14.519,20.714,14.720,Static decorative,62,62,293
+Biome10-039,Biome10.Scenery.16_Ringed planet,The Void,Sheet09-B1,15.96,0.0,-912.0,-37.00,world,6.800,9.706,6.837,Static decorative,77,77,334
+Biome10-040,Biome10.Scenery.17_Star Tendrils,The Void,Sheet05-A3,16.742,0.223,-935.0,-6.00,world,5.677,5.421,3.173,Static decorative,19,19,111
+Biome10-041,Biome10.Scenery.18_Hourglass of stars,The Void,Original / hourglass,16.05,0.0,-949.0,-43.00,world,5.980,10.488,5.980,Static decorative,63,56,230
+Biome10-042,Biome10.Scenery.19_Orbiting ruins,The Void,Sheet09-A3,15.96,0.0,-963.3,-42.00,world,6.800,9.569,6.707,Static decorative,62,46,219
+Biome10-043,Biome10.Scenery.20_Orbit Cubes,The Void,Sheet05-A2,15.96,0.0,-981.0,-16.00,world,6.867,11.472,5.825,Static decorative,22,22,124
+Biome10-044,Biome10.Scenery.21_Star Tendrils,The Void,Sheet05-A3,17.1,0.192,-994.0,-43.00,world,3.948,4.678,3.741,Static decorative,19,19,111
+Biome10-045,Biome10.Scenery.22_Star Tendrils,The Void,Sheet05-A3,27.1,32.352,-913.0,-46.00,world,6.984,8.577,7.143,Static decorative,19,19,111
+Biome10-046,Biome10.Scenery.23_Hourglass of stars,The Void,Original / hourglass,27.7,32.0,-929.0,-17.00,world,12.763,18.610,11.276,Static decorative,63,56,302
+Biome10-047,Biome10.Scenery.24_Orbiting ruins,The Void,Sheet09-A3,27.929,32.0,-979.0,-16.00,world,14.919,22.502,12.900,Static decorative,62,62,293
+Biome10-048,Biome10.Scenery.25_Orbit Cubes,The Void,Sheet05-A2,27.1,32.0,-992.0,-50.00,world,6.493,12.173,6.812,Static decorative,22,22,123
+Biome10-049,Biome10.Scenery.26_Orbiting ruins,The Void,Sheet09-A3,44.75,41.5,-913.0,-13.00,world,15.852,24.448,13.454,Static decorative,62,62,293
+Biome10-050,Biome10.Scenery.27_Star Tendrils,The Void,Sheet05-A3,44.6,41.868,-927.0,-41.00,world,7.756,8.967,7.099,Static decorative,19,19,111
+Biome10-051,Biome10.Scenery.28_Hourglass of stars,The Void,Original / hourglass,44.75,41.5,-947.0,-28.00,world,15.195,23.613,14.308,Static decorative,63,58,308
+Biome10-052,Biome10.Scenery.29_Star Tendrils,The Void,Sheet05-A3,44.6,42.082,-970.0,-61.00,world,10.666,14.191,13.748,Static decorative,19,19,111
+Biome10-053,Biome10.Scenery.30_Ringed planet,The Void,Sheet09-B1,44.75,41.5,-987.0,-16.00,world,14.177,20.418,14.720,Static decorative,77,77,382
+Biome10-054,Biome10.Skyline.Star ribbon,The Void,Original / binary comet,0.0,0.0,-935.0,0.00,world,25.421,12.712,10.482,Static decorative,48,40,204
+Biome10-055,Biome10.TerrainTrim.Arrival,The Void,Hanging sign,-15.95,13.4,-903.1,0.00,world,8.640,7.999,0.760,Static decorative,10,8,26
+Biome10-056,Biome10.TerrainTrim.L_Inner,The Void,Terrace,-20.0,30.5,-950.0,90.00,world,0.480,7.500,100.000,Static decorative,51,51,214
+Biome10-057,Biome10.TerrainTrim.L_Outer,The Void,Terrace,-36.0,40.0,-950.0,90.00,world,0.480,9.500,100.000,Static decorative,52,52,218
+Biome10-058,Biome10.TerrainTrim.L_Trailboard,The Void,High sign,-22.8,39.55,-900.19,0.00,world,7.680,3.880,0.460,Static decorative,6,6,12
+Biome10-059,Biome10.TerrainTrim.R_Inner,The Void,Terrace,20.0,30.5,-950.0,-90.00,world,0.480,9.500,100.000,Static decorative,53,53,224
+Biome10-060,Biome10.TerrainTrim.R_Outer,The Void,Terrace,36.0,40.0,-950.0,-90.00,world,0.480,7.500,100.000,Static decorative,52,52,219
+Biome10-061,Biome10.TerrainTrim.R_Trailboard,The Void,High sign,22.8,39.55,-900.19,0.00,world,7.680,3.880,0.460,Static decorative,6,6,12
+Biome11-001,Biome11.Accessories.01_Assay scales,Diamond Heights,Original / Assay scales,-15.33,0.0,-1052.0,45.00,world,3.659,3.463,3.659,Static decorative,19,11,40
+Biome11-002,Biome11.Accessories.02_Assay scales,Diamond Heights,Original / Assay scales,-23.72,32.0,-1039.0,51.00,world,4.420,4.365,4.753,Static decorative,19,13,47
+Biome11-003,Biome11.Accessories.03_Bullion cache,Diamond Heights,Original / Bullion cache,-45.21,41.5,-1056.0,34.00,world,8.260,4.637,7.881,Static decorative,22,22,113
+Biome11-004,Biome11.Accessories.04_Assay scales,Diamond Heights,Original / Assay scales,15.33,0.0,-1021.5,-28.00,world,3.584,3.209,2.900,Static decorative,19,11,40
+Biome11-005,Biome11.Accessories.05_Prospector case,Diamond Heights,Original / Prospector case,15.33,0.0,-1061.5,-22.00,world,5.025,3.551,4.335,Static decorative,21,13,49
+Biome11-006,Biome11.Accessories.06_Assay scales,Diamond Heights,Original / Assay scales,23.72,32.0,-1023.0,-34.00,world,4.475,4.044,3.913,Static decorative,19,13,47
+Biome11-007,Biome11.Accessories.07_Prospector case,Diamond Heights,Original / Prospector case,31.54,32.0,-1074.0,-28.00,world,6.453,4.476,5.803,Static decorative,21,18,65
+Biome11-008,Biome11.Accessories.08_Assay scales,Diamond Heights,Original / Assay scales,23.72,32.0,-1094.75,-45.00,world,5.289,5.007,5.289,Static decorative,19,13,50
+Biome11-009,Biome11.Accessories.09_Bullion cache,Diamond Heights,Original / Bullion cache,-14.32,-0.0,-1017.0,28.00,world,3.060,1.740,2.842,Static decorative,22,16,29
+Biome11-010,Biome11.Accessories.10_Prospector case,Diamond Heights,Original / Prospector case,-14.32,0.0,-1065.0,57.00,world,2.842,2.107,3.060,Static decorative,21,9,24
+Biome11-011,Biome11.Accessories.11_Bullion cache,Diamond Heights,Original / Bullion cache,14.32,-0.0,-1033.0,-13.00,world,3.060,1.892,2.630,Static decorative,22,16,53
+Biome11-012,Biome11.Accessories.12_Assay scales,Diamond Heights,Original / Assay scales,14.32,0.0,-1046.0,-24.00,world,3.060,2.740,2.344,Static decorative,19,11,36
+Biome11-013,Biome11.Features.Gilded gem spring 1,Diamond Heights,Detail 11,-20.0,0.0,-1032.0,90.00,world,4.870,30.005,10.225,Static decorative,52,50,197
+Biome11-014,Biome11.Features.Gilded gem spring 2,Diamond Heights,Detail 11,20.0,0.0,-1053.0,-90.00,world,4.870,30.005,10.225,Static decorative,52,49,190
+Biome11-015,Biome11.Features.Gilded gem spring 3,Diamond Heights,Detail 11,-20.0,0.0,-1072.0,90.00,world,4.870,30.005,10.225,Static decorative,52,50,197
+Biome11-016,Biome11.Features.Gilded gem spring 4,Diamond Heights,Detail 11,20.0,0.0,-1085.0,-90.00,world,4.870,30.005,10.225,Static decorative,52,50,197
+Biome11-017,Biome11.Features.Inlay -1,Diamond Heights,Detail 11,-20.0,0.0,-1050.0,90.00,world,0.180,19.714,82.246,Static decorative,31,16,32
+Biome11-018,Biome11.Features.Inlay 1,Diamond Heights,Detail 11,20.0,0.0,-1050.0,-90.00,world,0.180,19.297,84.561,Static decorative,31,15,30
+Biome11-019,Biome11.Features.The Lapidary Bridge,Diamond Heights,Crown crossing / complete span,0.0,0.0,-1046.0,0.00,world,41.845,17.631,8.860,Static decorative,157,155,732
+Biome11-020,Biome11.Landmark,Diamond Heights,Sheet05-B1,-27.725,32.0,-1059.0,11.00,world,15.750,23.064,13.536,Static decorative,97,93,443
+Biome11-021,Biome11.Scenery.01_Sapphire shaft,Diamond Heights,Sheet09-B2,-15.867,0.0,-1011.0,35.00,world,6.800,6.293,6.390,Static decorative,65,52,185
+Biome11-022,Biome11.Scenery.02_Treasure Chest,Diamond Heights,Sheet05-B3,-16.493,-0.029,-1022.0,29.00,world,5.717,4.251,5.651,Static decorative,16,16,74
+Biome11-023,Biome11.Scenery.03_Lapidary wheel,Diamond Heights,Sheet10-A3,-16.005,0.0,-1043.0,13.00,world,6.800,7.108,5.147,Static decorative,60,44,170
+Biome11-024,Biome11.Scenery.04_Diamond pipes,Diamond Heights,Sheet10-A2,-16.093,0.0,-1060.0,21.00,world,6.800,7.902,5.479,Static decorative,55,44,149
+Biome11-025,Biome11.Scenery.05_Treasure Chest,Diamond Heights,Sheet05-B3,-15.871,-0.037,-1083.0,21.00,world,7.041,5.491,6.915,Static decorative,16,16,82
+Biome11-026,Biome11.Scenery.06_Sapphire shaft,Diamond Heights,Sheet09-B2,-15.792,0.0,-1093.0,46.00,world,6.800,6.527,6.852,Static decorative,65,52,185
+Biome11-027,Biome11.Scenery.07_Lapidary wheel,Diamond Heights,Sheet10-A3,-27.7,32.0,-1013.142,44.00,world,13.008,13.197,12.900,Static decorative,60,60,252
+Biome11-028,Biome11.Scenery.08_Diamond Fan,Diamond Heights,Sheet05-B2,-27.1,32.0,-1029.0,19.00,world,8.006,10.240,5.036,Static decorative,20,19,78
+Biome11-029,Biome11.Scenery.09_Sapphire shaft,Diamond Heights,Sheet09-B2,-27.7,32.0,-1079.2,23.00,world,14.214,13.145,12.900,Static decorative,65,58,233
+Biome11-030,Biome11.Scenery.10_Diamond Fan,Diamond Heights,Sheet05-B2,-27.1,32.0,-1092.0,57.00,world,5.359,10.017,7.144,Static decorative,20,19,78
+Biome11-031,Biome11.Scenery.11_Diamond pipes,Diamond Heights,Sheet10-A2,-45.415,41.5,-1011.34,29.00,world,16.780,19.141,13.657,Static decorative,55,50,242
+Biome11-032,Biome11.Scenery.12_Sapphire shaft,Diamond Heights,Sheet09-B2,-44.75,41.5,-1025.683,37.00,world,15.562,14.464,14.720,Static decorative,65,58,277
+Biome11-033,Biome11.Scenery.13_Diamond Fan,Diamond Heights,Sheet05-B2,-44.6,41.5,-1044.0,54.00,world,9.954,18.142,12.568,Static decorative,20,20,83
+Biome11-034,Biome11.Scenery.14_Diamond pipes,Diamond Heights,Sheet10-A2,-45.636,41.5,-1068.873,43.00,world,16.780,19.424,14.705,Static decorative,55,50,242
+Biome11-035,Biome11.Scenery.15_Diamond Fan,Diamond Heights,Sheet05-B2,-44.6,41.5,-1086.0,33.00,world,11.827,16.584,8.962,Static decorative,20,20,83
+Biome11-036,Biome11.Scenery.16_Lapidary wheel,Diamond Heights,Sheet10-A3,16.038,0.0,-1014.0,-49.00,world,6.800,7.061,7.031,Static decorative,60,44,170
+Biome11-037,Biome11.Scenery.17_Diamond pipes,Diamond Heights,Sheet10-A2,16.096,0.0,-1027.0,-20.00,world,6.800,8.526,6.393,Static decorative,55,44,149
+Biome11-038,Biome11.Scenery.18_Treasure Chest,Diamond Heights,Sheet05-B3,16.068,-0.036,-1039.0,-18.00,world,6.728,5.373,6.591,Static decorative,16,16,82
+Biome11-039,Biome11.Scenery.19_Sapphire shaft,Diamond Heights,Sheet09-B2,15.795,0.0,-1068.0,-45.00,world,6.800,6.502,6.800,Static decorative,65,52,185
+Biome11-040,Biome11.Scenery.20_Treasure Chest,Diamond Heights,Sheet05-B3,17.1,-0.023,-1076.4,-11.00,world,4.003,3.425,3.903,Static decorative,16,16,60
+Biome11-041,Biome11.Scenery.21_Diamond Fan,Diamond Heights,Sheet05-B2,17.1,0.0,-1095.0,-56.00,world,4.778,8.793,6.213,Static decorative,20,19,78
+Biome11-042,Biome11.Scenery.22_Sapphire shaft,Diamond Heights,Sheet09-B2,27.7,32.0,-1014.236,-22.00,world,14.256,13.210,12.900,Static decorative,65,58,233
+Biome11-043,Biome11.Scenery.23_Treasure Chest,Diamond Heights,Sheet05-B3,27.1,31.97,-1028.0,-19.00,world,5.666,4.487,5.555,Static decorative,16,16,82
+Biome11-044,Biome11.Scenery.24_Diamond pipes,Diamond Heights,Sheet10-A2,28.76,32.0,-1037.081,-28.00,world,9.717,12.245,9.790,Static decorative,55,46,179
+Biome11-045,Biome11.Scenery.25_Treasure Chest,Diamond Heights,Sheet05-B3,27.1,31.954,-1065.0,-57.00,world,9.119,6.731,9.198,Static decorative,16,16,86
+Biome11-046,Biome11.Scenery.26_Lapidary wheel,Diamond Heights,Sheet10-A3,27.7,32.0,-1085.161,-34.00,world,14.156,14.038,12.900,Static decorative,60,60,252
+Biome11-047,Biome11.Scenery.27_Diamond Fan,Diamond Heights,Sheet05-B2,44.6,41.5,-1011.0,-32.00,world,12.974,18.031,9.588,Static decorative,20,20,83
+Biome11-048,Biome11.Scenery.28_Diamond pipes,Diamond Heights,Sheet10-A2,44.75,41.5,-1028.481,-22.00,world,15.382,19.275,14.720,Static decorative,55,50,242
+Biome11-049,Biome11.Scenery.29_Lapidary wheel,Diamond Heights,Sheet10-A3,44.75,41.5,-1048.154,-48.00,world,14.356,14.829,14.720,Static decorative,60,60,252
+Biome11-050,Biome11.Scenery.30_Treasure Chest,Diamond Heights,Sheet05-B3,44.6,41.437,-1068.0,-22.00,world,12.048,9.329,11.843,Static decorative,16,16,86
+Biome11-051,Biome11.Scenery.31_Sapphire shaft,Diamond Heights,Sheet09-B2,44.75,41.5,-1088.066,-27.00,world,16.029,14.755,14.720,Static decorative,65,58,277
+Biome11-052,Biome11.TerrainTrim.Arrival,Diamond Heights,Hanging sign,15.95,13.4,-1003.1,0.00,world,8.640,7.999,0.760,Static decorative,10,8,26
+Biome11-053,Biome11.TerrainTrim.L_Inner,Diamond Heights,Terrace,-20.0,30.5,-1050.0,90.00,world,0.480,7.500,100.000,Static decorative,49,47,194
+Biome11-054,Biome11.TerrainTrim.L_Outer,Diamond Heights,Terrace,-36.0,40.0,-1050.0,90.00,world,0.480,7.500,100.000,Static decorative,49,49,209
+Biome11-055,Biome11.TerrainTrim.L_Trailboard,Diamond Heights,High sign,-22.8,39.55,-1000.19,0.00,world,7.680,3.880,0.460,Static decorative,6,6,12
+Biome11-056,Biome11.TerrainTrim.R_Inner,Diamond Heights,Terrace,20.0,30.5,-1050.0,-90.00,world,0.480,7.500,100.000,Static decorative,47,43,177
+Biome11-057,Biome11.TerrainTrim.R_Outer,Diamond Heights,Terrace,36.0,40.0,-1050.0,-90.00,world,0.480,7.500,100.000,Static decorative,45,45,193
+Biome11-058,Biome11.TerrainTrim.R_Trailboard,Diamond Heights,High sign,22.8,39.55,-1000.19,0.00,world,7.680,3.880,0.460,Static decorative,6,6,12
+Biome12-001,Biome12.Accessories.01_Cloud cherub,Sky Sanctuary,Original / Cloud cherub,-15.214,0.0,-1170.941,31.00,world,3.393,2.977,2.550,Static decorative,22,16,73
+Biome12-002,Biome12.Accessories.02_Blossom urn,Sky Sanctuary,Original / Blossom urn,-15.33,0.0,-1183.257,48.00,world,2.664,3.520,2.696,Static decorative,24,17,81
+Biome12-003,Biome12.Accessories.03_Blossom urn,Sky Sanctuary,Original / Blossom urn,-23.723,32.0,-1104.75,43.00,world,3.884,5.089,3.859,Static decorative,24,21,97
+Biome12-004,Biome12.Accessories.04_Sunlit scroll,Sky Sanctuary,Original / Sunlit scroll,-23.72,32.0,-1136.0,20.00,world,5.698,5.276,4.753,Static decorative,19,13,60
+Biome12-005,Biome12.Accessories.05_Cloud cherub,Sky Sanctuary,Original / Cloud cherub,-23.559,32.0,-1170.126,37.00,world,4.073,3.753,3.453,Static decorative,22,16,89
+Biome12-006,Biome12.Accessories.06_Blossom urn,Sky Sanctuary,Original / Blossom urn,-40.041,41.5,-1192.25,20.00,world,4.648,5.501,3.673,Static decorative,24,21,105
+Biome12-007,Biome12.Accessories.07_Blossom urn,Sky Sanctuary,Original / Blossom urn,15.292,0.0,-1106.5,-20.00,world,3.189,3.779,2.524,Static decorative,24,21,97
+Biome12-008,Biome12.Accessories.08_Sunlit scroll,Sky Sanctuary,Original / Sunlit scroll,15.33,0.0,-1126.0,-37.00,world,4.373,3.934,4.141,Static decorative,19,13,40
+Biome12-009,Biome12.Accessories.09_Sunlit scroll,Sky Sanctuary,Original / Sunlit scroll,23.72,32.0,-1120.75,-43.00,world,5.452,4.959,5.378,Static decorative,19,13,60
+Biome12-010,Biome12.Accessories.10_Cloud cherub,Sky Sanctuary,Original / Cloud cherub,31.412,32.0,-1142.118,-20.00,world,6.013,4.943,3.828,Static decorative,22,16,89
+Biome12-011,Biome12.Accessories.11_Blossom urn,Sky Sanctuary,Original / Blossom urn,23.724,32.0,-1170.25,-37.00,world,3.250,4.111,3.067,Static decorative,24,21,97
+Biome12-012,Biome12.Accessories.12_Blossom urn,Sky Sanctuary,Original / Blossom urn,40.103,41.5,-1156.5,-43.00,world,3.889,5.096,3.864,Static decorative,24,21,97
+Biome12-013,Biome12.Accessories.13_Sunlit scroll,Sky Sanctuary,Original / Sunlit scroll,40.1,41.5,-1178.0,-20.00,world,5.787,5.359,4.828,Static decorative,19,13,60
+Biome12-014,Biome12.Accessories.14_Sunlit scroll,Sky Sanctuary,Original / Sunlit scroll,-14.32,-0.0,-1125.0,24.00,world,2.794,2.549,2.407,Static decorative,19,6,15
+Biome12-015,Biome12.Accessories.15_Cloud cherub,Sky Sanctuary,Original / Cloud cherub,14.262,0.0,-1173.0,-18.00,world,3.060,2.497,1.884,Static decorative,22,10,49
+Biome12-016,Biome12.Features.Cloud bank -1 1,Sky Sanctuary,Detail 12,-20.0,18.0,-1116.0,90.00,world,5.595,10.311,13.533,Static decorative,15,11,54
+Biome12-017,Biome12.Features.Cloud bank -1 2,Sky Sanctuary,Detail 12,-20.0,22.0,-1145.0,90.00,world,5.595,9.964,17.799,Static decorative,15,11,54
+Biome12-018,Biome12.Features.Cloud bank -1 3,Sky Sanctuary,Detail 12,-20.0,18.4,-1176.0,90.00,world,5.371,10.399,12.992,Static decorative,15,11,54
+Biome12-019,Biome12.Features.Cloud bank -1 4,Sky Sanctuary,Detail 12,-20.0,21.0,-1185.0,90.00,world,4.644,9.118,14.773,Static decorative,15,11,54
+Biome12-020,Biome12.Features.Cloud bank 1 1,Sky Sanctuary,Detail 12,20.0,20.0,-1123.0,-90.00,world,5.595,11.515,13.533,Static decorative,15,11,54
+Biome12-021,Biome12.Features.Cloud bank 1 2,Sky Sanctuary,Detail 12,20.0,24.0,-1141.0,-90.00,world,5.595,10.097,17.799,Static decorative,15,11,53
+Biome12-022,Biome12.Features.Cloud bank 1 3,Sky Sanctuary,Detail 12,20.0,20.4,-1171.0,-90.00,world,5.371,9.600,12.992,Static decorative,15,11,54
+Biome12-023,Biome12.Features.Cloud bank 1 4,Sky Sanctuary,Detail 12,20.0,23.0,-1183.0,-90.00,world,4.644,8.443,14.773,Static decorative,15,11,54
+Biome12-024,Biome12.Features.Sky gateway,Sky Sanctuary,Detail 12,0.0,0.0,-1155.6,0.00,world,37.020,16.571,4.490,Static decorative,58,58,334
+Biome12-025,Biome12.Features.Sky pier -1 1,Sky Sanctuary,Detail 12,-20.0,0.0,-1115.3,90.00,world,4.090,31.105,4.630,Static decorative,8,8,41
+Biome12-026,Biome12.Features.Sky pier -1 2,Sky Sanctuary,Detail 12,-20.0,0.0,-1155.6,90.00,world,4.090,31.105,4.630,Static decorative,8,8,41
+Biome12-027,Biome12.Features.Sky pier -1 3,Sky Sanctuary,Detail 12,-20.0,0.0,-1191.92,90.00,world,4.090,31.105,4.630,Static decorative,8,8,41
+Biome12-028,Biome12.Features.Sky pier 1 1,Sky Sanctuary,Detail 12,20.0,0.0,-1115.3,-90.00,world,4.090,31.105,4.630,Static decorative,8,8,41
+Biome12-029,Biome12.Features.Sky pier 1 2,Sky Sanctuary,Detail 12,20.0,0.0,-1155.6,-90.00,world,4.090,31.105,4.630,Static decorative,8,8,41
+Biome12-030,Biome12.Features.Sky pier 1 3,Sky Sanctuary,Detail 12,20.0,0.0,-1191.92,-90.00,world,4.090,31.105,4.630,Static decorative,8,8,41
+Biome12-031,Biome12.Finale.Column-1_1,Sky Sanctuary,Sheet06-B2,-13.94,0.0,-1197.68,0.00,world,3.626,26.580,4.300,Static decorative,8,8,40
+Biome12-032,Biome12.Finale.Column-1_2,Sky Sanctuary,Sheet06-B2,-17.76,0.0,-1197.68,0.00,world,3.626,33.580,4.300,Static decorative,8,8,40
+Biome12-033,Biome12.Finale.Column1_1,Sky Sanctuary,Sheet06-B2,13.94,0.0,-1197.68,0.00,world,3.626,26.580,4.300,Static decorative,8,8,40
+Biome12-034,Biome12.Finale.Column1_2,Sky Sanctuary,Sheet06-B2,17.76,0.0,-1197.68,0.00,world,3.626,33.580,4.300,Static decorative,8,8,40
+Biome12-035,Biome12.Finale.Summit Cup,Sky Sanctuary,Sheet06-B1,0.0,0.0,-1198.1,0.00,world,29.862,32.400,3.780,Static decorative,44,44,235
+Biome12-036,Biome12.Finale.Wing light -1_1,Sky Sanctuary,Sheet06-B3,-16.1,0.0,-1121.0,0.00,world,7.189,11.565,2.220,Static decorative,19,17,95
+Biome12-037,Biome12.Finale.Wing light -1_2,Sky Sanctuary,Sheet06-B3,-16.1,0.0,-1150.0,0.00,world,7.189,11.565,2.220,Static decorative,19,17,95
+Biome12-038,Biome12.Finale.Wing light -1_3,Sky Sanctuary,Sheet06-B3,-16.1,0.0,-1178.0,0.00,world,7.189,11.565,2.220,Static decorative,19,17,95
+Biome12-039,Biome12.Finale.Wing light 1_1,Sky Sanctuary,Sheet06-B3,16.1,0.0,-1121.0,0.00,world,7.189,11.565,2.220,Static decorative,19,17,95
+Biome12-040,Biome12.Finale.Wing light 1_2,Sky Sanctuary,Sheet06-B3,16.1,0.0,-1150.0,0.00,world,7.189,11.565,2.220,Static decorative,19,17,95
+Biome12-041,Biome12.Finale.Wing light 1_3,Sky Sanctuary,Sheet06-B3,16.1,0.0,-1178.0,0.00,world,7.189,11.565,2.220,Static decorative,19,17,95
+Biome12-042,Biome12.Landmark,Sky Sanctuary,Sheet06-A1,27.725,32.0,-1159.0,-11.00,world,15.750,27.240,12.563,Static decorative,101,100,478
+Biome12-043,Biome12.Scenery.01_Solar harp,Sky Sanctuary,Sheet10-B1,-15.786,0.0,-1108.0,47.00,world,6.800,11.890,7.834,Static decorative,62,35,162
+Biome12-044,Biome12.Scenery.02_Cloud Tree,Sky Sanctuary,Sheet06-A2,-16.739,0.247,-1132.0,71.00,world,6.270,11.219,9.089,Static decorative,14,14,75
+Biome12-045,Biome12.Scenery.03_Marble belfry,Sky Sanctuary,Sheet09-B3,-16.013,0.0,-1142.0,35.00,world,6.800,9.054,6.851,Static decorative,61,56,206
+Biome12-046,Biome12.Scenery.04_Fountain of flight,Sky Sanctuary,Sheet10-B2,-15.96,0.0,-1164.0,33.00,world,6.800,9.830,6.800,Static decorative,80,79,255
+Biome12-047,Biome12.Scenery.05_Halo Wings,Sky Sanctuary,Sheet06-A3,-16.403,0.023,-1187.0,15.00,world,6.314,3.862,2.652,Static decorative,17,17,67
+Biome12-048,Biome12.Scenery.06_Marble belfry,Sky Sanctuary,Sheet09-B3,-27.7,32.0,-1114.345,49.00,world,12.261,16.447,12.900,Static decorative,61,57,262
+Biome12-049,Biome12.Scenery.07_Halo Wings,Sky Sanctuary,Sheet06-A3,-27.1,32.027,-1128.0,26.00,world,6.857,4.447,3.662,Static decorative,17,17,99
+Biome12-050,Biome12.Scenery.08_Fountain of flight,Sky Sanctuary,Sheet10-B2,-27.7,32.0,-1146.0,27.00,world,12.900,18.392,12.900,Static decorative,80,80,365
+Biome12-051,Biome12.Scenery.09_Halo Wings,Sky Sanctuary,Sheet06-A3,-27.1,32.04,-1165.0,11.00,world,11.034,6.670,4.532,Static decorative,17,17,99
+Biome12-052,Biome12.Scenery.10_Solar harp,Sky Sanctuary,Sheet10-B1,-27.922,32.0,-1185.0,15.00,world,15.130,21.872,10.252,Static decorative,62,51,250
+Biome12-053,Biome12.Scenery.11_Cloud Tree,Sky Sanctuary,Sheet06-A2,-44.6,41.766,-1110.0,33.00,world,9.626,12.068,8.060,Static decorative,14,14,75
+Biome12-054,Biome12.Scenery.12_Fountain of flight,Sky Sanctuary,Sheet10-B2,-44.75,41.5,-1125.0,21.00,world,14.720,20.930,14.720,Static decorative,80,80,401
+Biome12-055,Biome12.Scenery.13_Cloud Tree,Sky Sanctuary,Sheet06-A2,-44.6,41.949,-1146.0,57.00,world,13.884,20.375,16.253,Static decorative,14,14,75
+Biome12-056,Biome12.Scenery.14_Marble belfry,Sky Sanctuary,Sheet09-B3,-44.75,41.5,-1167.381,37.00,world,14.518,19.281,14.720,Static decorative,61,61,286
+Biome12-057,Biome12.Scenery.15_Cloud Tree,Sky Sanctuary,Sheet06-A2,-44.6,41.793,-1185.0,38.00,world,10.404,13.304,9.386,Static decorative,14,14,75
+Biome12-058,Biome12.Scenery.16_Halo Wings,Sky Sanctuary,Sheet06-A3,16.226,0.025,-1110.0,-22.00,world,6.667,4.213,3.034,Static decorative,17,17,99
+Biome12-059,Biome12.Scenery.17_Fountain of flight,Sky Sanctuary,Sheet10-B2,15.96,0.0,-1134.0,-32.00,world,6.800,9.800,6.800,Static decorative,80,79,249
+Biome12-060,Biome12.Scenery.18_Solar harp,Sky Sanctuary,Sheet10-B1,16.042,0.0,-1143.0,-40.00,world,6.800,10.121,5.574,Static decorative,62,35,158
+Biome12-061,Biome12.Scenery.19_Cloud Tree,Sky Sanctuary,Sheet06-A2,16.737,0.217,-1165.0,-64.00,world,5.959,9.821,7.954,Static decorative,14,14,75
+Biome12-062,Biome12.Scenery.20_Marble belfry,Sky Sanctuary,Sheet09-B3,16.145,0.0,-1185.0,-28.00,world,6.800,8.843,6.196,Static decorative,61,56,202
+Biome12-063,Biome12.Scenery.21_Solar harp,Sky Sanctuary,Sheet10-B1,28.142,32.0,-1113.0,-17.00,world,15.130,21.210,9.089,Static decorative,62,51,246
+Biome12-064,Biome12.Scenery.22_Cloud Tree,Sky Sanctuary,Sheet06-A2,27.1,32.297,-1129.0,-26.00,world,10.923,13.486,8.426,Static decorative,14,14,75
+Biome12-065,Biome12.Scenery.23_Fountain of flight,Sky Sanctuary,Sheet10-B2,27.7,32.0,-1179.0,-23.00,world,12.900,18.336,12.900,Static decorative,80,80,365
+Biome12-066,Biome12.Scenery.24_Cloud Tree,Sky Sanctuary,Sheet06-A2,27.1,32.291,-1192.0,-11.00,world,10.496,13.192,6.444,Static decorative,14,14,75
+Biome12-067,Biome12.Scenery.25_Fountain of flight,Sky Sanctuary,Sheet10-B2,44.75,41.5,-1112.0,-20.00,world,14.720,20.942,14.720,Static decorative,80,80,401
+Biome12-068,Biome12.Scenery.26_Halo Wings,Sky Sanctuary,Sheet06-A3,44.6,41.549,-1129.0,-45.00,world,10.174,8.133,10.174,Static decorative,17,17,99
+Biome12-069,Biome12.Scenery.27_Marble belfry,Sky Sanctuary,Sheet09-B3,44.861,41.5,-1146.117,-36.00,world,15.729,20.091,14.720,Static decorative,61,61,286
+Biome12-070,Biome12.Scenery.28_Halo Wings,Sky Sanctuary,Sheet06-A3,44.6,41.559,-1169.0,-26.00,world,15.339,9.947,8.191,Static decorative,17,17,99
+Biome12-071,Biome12.Scenery.29_Solar harp,Sky Sanctuary,Sheet10-B1,45.164,41.5,-1188.839,-42.00,world,16.780,25.294,14.292,Static decorative,62,51,254
+Biome12-072,Biome12.Skyline.Prismatic sunrise,Sky Sanctuary,Sheet10-B3,0.0,0.0,-1189.3,0.00,world,44.340,28.175,4.265,Static decorative,157,139,703
+Biome12-073,Biome12.TerrainTrim.Arrival,Sky Sanctuary,Hanging sign,-15.95,13.4,-1103.1,0.00,world,8.640,7.999,0.760,Static decorative,10,8,26
+Biome12-074,Biome12.TerrainTrim.L_Inner,Sky Sanctuary,Terrace,-20.0,30.5,-1150.0,90.00,world,0.480,7.500,100.000,Static decorative,47,47,197
+Biome12-075,Biome12.TerrainTrim.L_Outer,Sky Sanctuary,Terrace,-36.0,40.0,-1150.0,90.00,world,0.480,7.500,100.000,Static decorative,45,45,193
+Biome12-076,Biome12.TerrainTrim.L_Trailboard,Sky Sanctuary,High sign,-22.8,39.55,-1100.19,0.00,world,7.680,3.880,0.460,Static decorative,6,6,12
+Biome12-077,Biome12.TerrainTrim.R_Inner,Sky Sanctuary,Terrace,20.0,30.5,-1150.0,-90.00,world,0.480,7.500,100.000,Static decorative,48,47,196
+Biome12-078,Biome12.TerrainTrim.R_Outer,Sky Sanctuary,Terrace,36.0,40.0,-1150.0,-90.00,world,0.480,7.500,100.000,Static decorative,46,46,197
+Biome12-079,Biome12.TerrainTrim.R_Trailboard,Sky Sanctuary,High sign,22.8,39.55,-1100.19,0.00,world,7.680,3.880,0.460,Static decorative,6,6,12

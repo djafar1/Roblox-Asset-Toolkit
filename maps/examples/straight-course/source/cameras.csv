@@ -1,0 +1,16 @@
+Name,Camera X,Camera Y,Camera Z,Target X,Target Y,Target Z,Field of view,Before and after
+Seam,-14.5,3.8,-42,-20,1,-44.75,66,yes
+Player,-5.8,5.25,-35.5,-16,3.1,-54.4,72,yes
+Orchard,1,6,-13,-12.7,8,-30,71,yes
+Spawn,0,13.25,14,0,2.4,-61,72,yes
+Keep,0,5.25,-724,0,15,-752,76,yes
+Bridge,3,47,-1017,0,30,-1046,65,yes
+Lab,0,5.25,-822,0,12,-862,80,yes
+Boundary,-13.3,4,-94,-17,1.5,-101,72,yes
+Ridge,23,45,-112,0,28,-43,70,yes
+Sun,0,5.25,-1162,0,23,-1194,76,yes
+Apple,-8,7,-19,-16,9,-26,70,after only
+Scale,-15,5,-36,-20,5,-36,60,after only
+Opposite,14,4,-49,20,1,-50,66,after only
+End,0,5.25,-1178,0,11,-1198,74,after only
+Castle,-11,46,-716,26,47,-759,69,after only

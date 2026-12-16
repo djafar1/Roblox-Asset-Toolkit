@@ -4,7 +4,9 @@ For prop examples see the [reference gallery](../style-references/README.md). Ad
 
 ## How to use
 
-Attach this file, paste [the short input](02-stud-map-input.md) and supply the approved editable map. A [Map Builder](01-map-builder.md) checkpoint, local place or individual model works. Select anything from one face to a whole world. Include dimensions and reference crops when available. `Auto` lets the agent choose and explain a setting. This stage treats **3D world surfaces**. It leaves screen UI and character artwork alone.
+Attach this file, paste [the short input](02-stud-map-input.md) and identify the editable place or model. Select anything from one face to a whole world. Include dimensions and reference crops when available. `Auto` lets the agent choose and explain a setting. This stage treats **3D world surfaces**. It leaves screen UI and character artwork alone.
+
+On a full [Map Builder](01-map-builder.md) project, use this optional pass after the creator has approved the grayscale layout in A and the first finished area in B, and the remaining art in C is complete. A single-area map can go straight from approved B to Stud Map. Continue in the **same editable place**. Bring the finished asset IDs or names, any existing texture settings, exceptions and a saved player view. For a standalone finish or repair, start directly with the requested object and its surroundings.
 
 For example, set `TARGET SURFACES` to “Workshop walls on all six plots, levels 2 and 3” and `EXCEPTIONS` to “Leave windows, signs and purchase pads smooth.” For one room, name just the floor or walls. Omit plot, route and level details when they do not apply.
 
@@ -15,7 +17,7 @@ TARGET SURFACES: [Area, object IDs, faces, copies and upgrade levels to include]
 COLOR AND RELIEF: [Keep current colors or give a palette and edge treatment]
 EXCEPTIONS: [Signs, gameplay cues, smooth trim and meshes already finished]
 CAMERA AND DEVICE: [View, distance, speed and target screen size]
-LOCAL OUTPUT TARGET: [New folder for this finish]
+SCREENSHOTS: [Where to save matching before and after views]
 ```
 
 ## Instructions for the agent
@@ -24,11 +26,11 @@ Accept equivalent plain-language requests. Treat blank fields and unfilled brack
 
 ## Preserve the approved map
 
-Use the user's current instructions. Work in a fresh local copy. Record the original revision, reference roles and material permissions. Inspect imported scripts and dependencies before Play. Save baseline views before changing anything. Preserve transforms, pivots, collision, access, gameplay markers, state changes and art outside the requested finish.
+Use the editable place the creator selected. An optional backup can preserve the previous revision. Save normally in the same place and leave publishing to the creator. Record the original revision, reference roles and material permissions. Inspect imported scripts and dependencies before Play. Capture a wall-to-floor seam up close and the same spot from the player camera before changing anything. For an isolated prop, choose a visible corner and a normal viewing distance. Preserve transforms, pivots, collision, access, gameplay markers, state changes and art outside the requested finish.
 
 With `Auto`, start with broad visible faces inside the requested scope. Reserve smooth areas for labels, action cues and deliberate trim. Select one representative surface and a join or corner if present. Record each face's width and height along its **local surface axes**. Use an owned or permitted texture, an approved material or a built-in Studio surface that passes the target views.
 
-Inventory textures, native face surfaces, material variants and baked finishes. For generated worlds or upgrades, inspect active assignments in Play and find what recreates each one. Edit the persistent source in the working copy. When a shared material or template also affects excluded objects, isolate the selected assignments first. Record previous values for a reversible pass.
+Inventory textures, native face surfaces, material variants and baked finishes. For generated worlds or upgrades, inspect active assignments in Play and find what recreates each one. Edit the persistent source in the selected place. When a shared material or template also affects excluded objects, isolate the selected assignments first. Record previous values for a reversible pass.
 
 If supplied, match the [03 · Map Asset Generator](03-map-assets.md) rows by ID, area or plot and variant. Carry over the footprint and height in studs, base or mount, count, role, access or interaction clearance and palette. Use approved views from [04 · Asset Reference Images](04-asset-reference-images.md) to choose material breaks and smooth exceptions. Measure the actual imported faces for tiling. Return finish settings against the same IDs. Neither file is required.
 
@@ -67,6 +69,7 @@ Prefer a tiled texture or shared material on large areas. Keep the underlying pa
 | Method | Authoring and verification |
 | --- | --- |
 | Roblox Texture | Set the intended face and the full tile spans with `StudsPerTileU` and `StudsPerTileV`. Use `OffsetStudsU` and `OffsetStudsV` to align neighboring rows. Check both axes at each change of orientation. See [Roblox Texture](https://create.roblox.com/docs/reference/engine/classes/Texture). |
+| Existing opaque SurfaceGui pattern | A texture on the underlying part can be hidden. Add one tiled ImageLabel above the color pattern, beneath any lettering. Convert the desired tile span to a fraction of each local face dimension. Keep the same pitch as adjoining Texture faces. |
 | Built-in surface | Confirm the selected face renders as expected in the saved place and at the intended graphics settings. Measure the visible repeat. If fixed spacing cannot meet the brief, use an approved tile or record the limitation. |
 | Mesh or material | Check scale after import on flat and sloped samples, including a diagonal. Keep color and relief maps registered. Check for stretching where a UV chart turns or ends. Record the material dependency and asset access. |
 
@@ -86,14 +89,14 @@ If no usable texture is available, deliver an original tile and its repeat speci
 | Squares become rectangles | Face dimensions, UV orientation and cells per axis | Recalculate U and V spans independently |
 | A thin row at every boundary | Module lengths and phase at the first shared edge | Carry phase or end at a deliberate trim |
 | Shimmer while moving | Coplanar layers, very fine repeats, contrast at distance | Remove duplicate finishes, then compare larger pitch or softer edges |
-| Pattern disappears after reopening | Runtime replacements, saved assignments and permissions | Repair the generating source or dependency in the working copy |
+| Pattern disappears after reopening | Runtime replacements, saved assignments and permissions | Repair the generating source or dependency in the same place |
 
 ## Verify the saved result
 
-1. Reopen the output. Verify the textures load in the intended environment. Compare positions, sizes, pivots, collision, usable space and interactions against the baseline. Check relevant transitions, copies and upgrade states, including an excluded surface where available.
+1. Save and reopen the same editable place or model. Verify the textures load in the intended environment. Compare positions, sizes, pivots, collision, usable space and interactions against the baseline. Check relevant transitions, copies and upgrade states, including an excluded surface where available.
 2. Capture matching before and after frames with the same camera transform, field of view, viewport, lighting and exposure. Include a close crop with several repeats, a seam if present and the gameplay view at target size. For mobile traversal, include a phone-sized moving view. Check the brightest and darkest expected lighting. Keep recording frames clean and identify scale, view direction and measured interval in annotations or a keyed shot list.
 3. Review at target size. Look for clipped edge squares, phase jumps, flat areas in sunlight, blown highlights and distracting distant repetition. Count instances and texture layers before and after. Separate measured device performance from simulated screen framing.
-4. Deliver an editable local copy and any permitted material files. Include a table of surface names, face dimensions, method, tile span, pitch, alignment treatment and exceptions. Distinguish supplied, proposed, estimated and measured values. List unresolved asset permissions and any checks still needed in Studio.
+4. Return the saved location, matched screenshots and any permitted material files. Include a table of surface names, face dimensions, method, tile span, pitch, alignment treatment and exceptions. Distinguish supplied, proposed, estimated and measured values. List unresolved asset permissions and any checks still needed in Studio.
 
 Use one row per distinct surface treatment. Record numeric offsets in the face's local orientation. For a fixed native treatment, label unavailable controls as fixed.
 

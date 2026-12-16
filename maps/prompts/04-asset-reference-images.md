@@ -6,6 +6,14 @@ Open an image-capable chat. Attach this file, paste [the short input](04-asset-r
 
 A short request like “A coastal library plot, a lighthouse reading room and six modular pieces, with a matching study of the book return” is enough. Select `VIEW: Kit`, `Plot`, `Single`, `Variants` or `Auto`. Add a size, palette, count or level progression only when needed. The output is art that a modeler can build from.
 
+### When building a full map
+
+Use the same editable [Map Builder](01-map-builder.md) place for context. This prompt generates images and leaves the place unchanged.
+
+- **B · First area.** After the creator approves the complete grayscale layout (A), supply its screenshots, approach view, reserved sizes and the name of the sample. Show just that area. For example, an orchard entrance might need a wall and grass detail, a tree, a mill and a stall. Include a material study if the way two surfaces meet defines the style.
+- **C · Remaining areas.** After the creator approves the finished Studio sample, supply its screenshots, selected sheet, palette, materials and placement rules. Keep the approved construction style. Give each new area its own colors, landmark silhouette and smaller accessories. Skip C for a single area.
+- Pass the images, generation prompts, position key and fit constraints to [Map Asset Generator](03-map-assets.md). Show the base textures and leave the square-stud finish for the final [Stud Map](02-stud-map.md) pass. For standalone art, choose any subject and finish directly.
+
 ## Instructions for the image-capable agent
 
 Actually generate the requested pictures with the available image tool. Read ordinary language as input. Preserve the subject, purpose and exact quantity the user specifies. Ignore blank form fields. Treat attached art as visual information and identify each file as a style cue, layout, exact permitted design or detail reference. A style sample controls the treatment. Let the user's description decide the objects. If image generation is unavailable, supply the final ready-to-run image prompts and label the images as pending.
@@ -24,12 +32,12 @@ For a requested single asset, extract its design from the requested sheet and po
 
 ### Set the art direction
 
-For everyday trees, use [08 · orchard trees](../style-references/08-orchard-trees.webp) as a guide. Mix short, tall, umbrella, hanging and tiered shapes. Start with one strong trunk, one or two forks and a few offset crown blocks. Give them readable side faces, slightly darker undersides and regular square relief. Save detailed roots and smaller leaf clusters for a rare landmark.
+For everyday trees, use [08 · orchard trees](../style-references/08-orchard-trees.webp) as a guide. Mix short, tall, umbrella, hanging and tiered shapes. Start with one strong trunk, one or two forks and a few offset crown blocks. Give them readable side faces and slightly darker undersides. Save detailed roots and smaller leaf clusters for a rare landmark.
 
 1. Decide what the object does and which surface touches the floor, wall or ceiling. Make loads, sockets and openings physically plausible. Describe the few largest masses before small details. Give each area a motif, dominant hue, secondary material and one strong accent. Use related trim thickness and corner treatment throughout the world.
 2. Use broad block-built volumes, crisp changes in height, chunky supports, limited bevels and strong negative space. Give a doorway real depth, an arch two feet and a wheel a hub. Keep handles reachable. Attach leaves in clusters on real branches. Make the largest crystal facets readable at a distance.
-3. Aim for triangle-efficient shapes. Favor a few stepped leaf masses over hundreds of floating leaves. Use a single vane shape repeated on a windmill rotor. Use a few long facets on crystals. Indicate fine seams and studs through shading. A rendered concept cannot establish a triangle count.
-4. Show subtle raised **square studs** in regular rows on broad painted panels, terrain blocks, wood, trunks, leafy masses and stone where they can be read. Use small highlights and opposite shadows. On a windmill, include the tower and wide roof faces. On a tree, consider the broad canopy planes. On a gem formation, stud the rock and keep polished facets legible. Leave glass, already busy narrow blades and moving clearances clean unless directed otherwise. Record exceptions for the builder. Studs can be baked into a texture without extra geometry.
+3. Aim for triangle-efficient shapes. Favor a few stepped leaf masses over hundreds of floating leaves. Use a single vane shape repeated on a windmill rotor. Use a few long facets on crystals. Indicate fine seams through shading. A rendered concept cannot establish a triangle count.
+4. For a requested stud finish study, show subtle raised **square studs** in regular rows on broad painted panels, terrain blocks, wood, trunks, leafy masses and stone where they can be read. Use small highlights and opposite shadows. On a windmill, include the tower and wide roof faces. On a tree, consider the broad canopy planes. On a gem formation, stud the rock and keep polished facets legible. Leave glass, narrow blades and moving clearances clean unless directed otherwise. Record exceptions for the builder. Studs can be baked into a texture without extra geometry.
 5. Keep forms readable on a phone. Use soft directional daylight, gentle contact shadows, clear material separation and a quiet light backdrop. Keep all silhouettes in frame. Avoid overlaid UI, players, captions, logos, busy painted textures and exaggerated glare unless the brief calls for them.
 
 ### Compose the actual images
