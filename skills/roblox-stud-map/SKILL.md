@@ -1,16 +1,20 @@
 ---
 name: roblox-stud-map
-description: Apply or repair raised square stud finishes on Roblox world floors, walls, trim and props. Use for physical repeat size, orientation, seam alignment and gameplay-camera checks. Excludes screen UI and character texture work.
+description: Plan, apply or repair raised square stud finishes on Roblox world surfaces, from a single prop to repeated plots, upgrade levels or an entire map. Use for pitch, orientation, seams and camera checks. Excludes screen UI and character textures.
 ---
 
 # Roblox Stud Map
 
+Use the [reference gallery](../../maps/style-references/README.md) for the appearance of relief on broad prop faces. Match pitch to nearby surfaces using textures. Keep the extra geometry for the stud pattern at zero.
+
 Read [02 · Stud Map](../../maps/prompts/02-stud-map.md) as the production instructions. Use the [matching input](../../maps/prompts/02-stud-map-input.md) for a handoff or take the same information from the conversation. Resolve paths from this folder.
 
-Identify the approved editable stage, permitted materials, target faces, exceptions and player camera. Measure the baseline in studs. Check how many cells the source tile contains before setting physical tile spans. For a fixed native surface, verify its rendered repeat. For an unspecified pitch, compare three samples at the same camera.
+Identify the approved editable stage, permitted materials, target faces, included copies or states, exceptions and player camera. For analysis or images alone, plan the treatment and identify the editable source needed to apply it.
 
-Use the supplied [stud close-ups](../../maps/references/04-studs/) when available. With images alone, plan a treatment and identify what editable source is needed for application. For an already textured mesh, check its imported scale before choosing whether it needs [voxel 05](../../voxel/prompts/05-stud-textures.md). Avoid a second layer over baked studs.
+Use supplied [stud close-ups](../../maps/references/04-studs/) and [style references](../../maps/style-references/README.md). If available, match [03 · Map Asset Generator](../../maps/prompts/03-map-assets.md) rows and [04 · Asset Reference Images](../../maps/prompts/04-asset-reference-images.md) by ID, area or plot and variant. Preserve footprint and height in studs, base or mount, count, role, interaction clearance and palette. Record the finish under the same ID.
 
-Edit a separate local copy. Preserve the collision layout, pivots, cues and approved geometry. Inspect which source assigns the finish at runtime. Check a floor join, a reversed face and a corner in both direct light and shade. Reapply on a small sample to confirm no duplicate finish is added.
+Measure actual faces in studs. Count cells in the tile before setting physical spans. For fixed native surfaces, verify the rendered repeat. For unspecified pitch, compare three samples at the same camera. Check imported mesh scale before using [voxel 05](../../voxel/prompts/05-stud-textures.md). Avoid overlays on baked studs.
 
-Reopen the saved map and compare matching close, seam and phone-sized running views. Return the editable result, per-surface values and exceptions, changes in rendering cost where measured, and any unverified Studio or device checks.
+Edit a separate local copy. Preserve collision, pivots, cues and geometry. Trace runtime assignments and isolate shared materials if changes could reach excluded copies. Align connected faces and check rotated or moving pieces under representative lighting. Reapply a small sample to check for duplicates.
+
+Reopen the result. Compare matching close and gameplay views at target size, including relevant seams and state changes. Return the editable result, per-surface values, exceptions, measured costs and pending Studio or device checks.

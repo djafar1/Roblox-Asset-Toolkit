@@ -2,7 +2,7 @@
 
 Build an original map, shape its props in Blender and check the result in Roblox Studio. Each step has a **production prompt** to attach and a **short input** to paste. You can start at any step with your own approved work.
 
-[Map guide](maps/README.md) · [Reference folders](maps/references/README.md) · [Voxel guide](voxel/README.md) · [VFX guide](vfx/README.md)
+[Map guide](maps/README.md) · [Object gallery](maps/style-references/README.md) · [Your references](maps/references/README.md) · [Voxel Model Workflow](voxel/README.md) · [VFX guide](vfx/README.md)
 
 ## Start here
 
@@ -17,10 +17,23 @@ Build an original map, shape its props in Blender and check the result in Roblox
 | --- | --- | --- | --- |
 | Plan the route and build in stages | [Map Builder](maps/prompts/01-map-builder.md) | [Input](maps/prompts/01-map-builder-input.md) | [Map Builder skill](skills/roblox-map-builder/SKILL.md) |
 | Align raised squares on floors, walls and props | [Stud Map](maps/prompts/02-stud-map.md) | [Input](maps/prompts/02-stud-map-input.md) | [Stud Map skill](skills/roblox-stud-map/SKILL.md) |
+| Create a kit for a room, plot, region or entire world | [Map Asset Generator](maps/prompts/03-map-assets.md) | [Input](maps/prompts/03-map-assets-input.md) | [Map Assets skill](skills/roblox-map-assets/SKILL.md) |
+| Generate concept art in ChatGPT | [Asset Reference Images](maps/prompts/04-asset-reference-images.md) | [Input](maps/prompts/04-asset-reference-images-input.md) | [Reference Images skill](skills/roblox-asset-reference-images/SKILL.md) |
+| Build a selected prop from a sheet or description | [Specific Map Asset](maps/prompts/05-specific-map-asset.md) | [Input](maps/prompts/05-specific-map-asset-input.md) | [Map Assets skill](skills/roblox-map-assets/SKILL.md) |
 
 Keep `skills/`, `maps/` and `voxel/` together when using the agent instructions. In a local coding chat, point to the skill file by path. For example, “Read `skills/roblox-map-builder/SKILL.md`. Analyze the pictures in `maps/references/` and give me a dimension sheet before building.” The prompts also work directly in chat.
 
-## Voxel assets and effects
+### Pick an object
+
+[![Apple tree, pine, birch, acacia, willow and blossom tree](maps/style-references/08-orchard-trees.webp)](maps/style-references/README.md)
+
+**Try it.** Attach the [tree sheet](maps/style-references/08-orchard-trees.webp) with [Specific Map Asset](maps/prompts/05-specific-map-asset.md). Ask “Build only 08-B2, the willow in the lower middle. Make it 12 studs tall and keep the path under its hanging leaves clear. I can see 15 at once.”
+
+[Explore the entire gallery](maps/style-references/README.md) · [Reuse the image prompts](maps/style-references/generation-prompts.md)
+
+## Voxel Model Workflow and effects
+
+Start from an image, description or approved map design with the [workflow guide](voxel/README.md) or [Voxel Model Workflow skill](skills/roblox-voxel-model-workflow/SKILL.md).
 
 | Goal | Attach | Paste |
 | --- | --- | --- |
@@ -36,4 +49,4 @@ Keep `skills/`, `maps/` and `voxel/` together when using the agent instructions.
 
 **Building a map with custom props?** Reserve space in the whitebox first. Take the approved size and a reference view into voxel stage 02, then return to the [map guide](maps/README.md#bring-a-voxel-prop-into-the-map) for placement and surface checks.
 
-This release contains prompts, guides and empty folders for your own references. See [sources and permissions](THIRD_PARTY_NOTICES.md) for attribution and reuse.
+This release includes prompts, illustrated references and separate folders for your own pictures. See [sources and permissions](THIRD_PARTY_NOTICES.md) for attribution and reuse.

@@ -1,5 +1,7 @@
 # Reference images for your map
 
+The [public gallery](../style-references/README.md) contains numbered objects, concept sheets and image prompts. Keep your own project pictures here in the local reference folders.
+
 Download the toolkit or clone it. Drop pictures in the folders below on **your computer**. A written description also works. Use only the folders you need. If the agent cannot read your local folder, attach the pictures with the matching short input.
 
 | Folder | Best view to provide | What the builder can learn |

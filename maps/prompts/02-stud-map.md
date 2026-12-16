@@ -1,13 +1,17 @@
 # 02 · Finish a Roblox map with raised square studs
 
+For prop examples see the [reference gallery](../style-references/README.md). Add the square relief as a texture on the existing surface with zero extra triangles for the pattern. Check the sides of trees, the tower of a windmill and the rock behind a crystal as carefully as the top faces. Use [Specific Map Asset](05-specific-map-asset.md) if the underlying mesh also needs work.
+
 ## How to use
 
-Attach this file, paste [the short input](02-stud-map-input.md) and supply the approved editable map. A [Map Builder](01-map-builder.md) checkpoint works, as does a separate local place or model. Include a dimension sheet and reference crops when available. `Auto` lets the agent choose and explain a setting. This stage treats **3D world surfaces**. It leaves screen UI and character artwork alone.
+Attach this file, paste [the short input](02-stud-map-input.md) and supply the approved editable map. A [Map Builder](01-map-builder.md) checkpoint, local place or individual model works. Select anything from one face to a whole world. Include dimensions and reference crops when available. `Auto` lets the agent choose and explain a setting. This stage treats **3D world surfaces**. It leaves screen UI and character artwork alone.
 
-The short input is optional. You can point `STUD REFERENCES` to [04-studs](../references/04-studs/) in a local checkout, attach close-ups directly, or describe the finish. Add only the controls you need.
+For example, set `TARGET SURFACES` to “Workshop walls on all six plots, levels 2 and 3” and `EXCEPTIONS` to “Leave windows, signs and purchase pads smooth.” For one room, name just the floor or walls. Omit plot, route and level details when they do not apply.
+
+Point `STUD REFERENCES` to [04-studs](../references/04-studs/), attach close-ups, describe the finish or select cues from [style references](../style-references/README.md). The short input is optional. Edit existing fields or add controls as needed.
 
 ```text
-TARGET SURFACES: [Floor, wall, roof, trim and prop faces]
+TARGET SURFACES: [Area, object IDs, faces, copies and upgrade levels to include]
 COLOR AND RELIEF: [Keep current colors or give a palette and edge treatment]
 EXCEPTIONS: [Signs, gameplay cues, smooth trim and meshes already finished]
 CAMERA AND DEVICE: [View, distance, speed and target screen size]
@@ -20,18 +24,30 @@ Accept equivalent plain-language requests. Treat blank fields and unfilled brack
 
 ## Preserve the approved map
 
-Use the user's current instructions. Work in a fresh local copy. Record the original revision, reference roles and material permissions. Inspect any imported scripts and dependencies before Play. Save baseline views before changing anything. Keep transforms, pivots, collision, routes, gameplay markers and existing art intact.
+Use the user's current instructions. Work in a fresh local copy. Record the original revision, reference roles and material permissions. Inspect imported scripts and dependencies before Play. Save baseline views before changing anything. Preserve transforms, pivots, collision, access, gameplay markers, state changes and art outside the requested finish.
 
-Pick a representative strip containing a broad floor, a shared seam, an outside corner and a large prop. Record the width and height of each face along its **local surface axes**. Reserve smooth areas for readable labels, action cues and deliberate trim. Use an owned or permitted texture, an existing approved material or a built-in Studio surface that passes the target views.
+With `Auto`, start with broad visible faces inside the requested scope. Reserve smooth areas for labels, action cues and deliberate trim. Select one representative surface and a join or corner if present. Record each face's width and height along its **local surface axes**. Use an owned or permitted texture, an approved material or a built-in Studio surface that passes the target views.
 
-Inventory each existing finish first. Check for texture objects, native face surfaces, material variants and baked mesh textures. Inspect the active assignments in Play if the world is generated at runtime. Identify the source that recreates them on load. Make persistent changes to the editable copy at that source. Record its previous values for a reversible pass. Keep this inventory with the saved map.
+Inventory textures, native face surfaces, material variants and baked finishes. For generated worlds or upgrades, inspect active assignments in Play and find what recreates each one. Edit the persistent source in the working copy. When a shared material or template also affects excluded objects, isolate the selected assignments first. Record previous values for a reversible pass.
+
+If supplied, match the [03 · Map Asset Generator](03-map-assets.md) rows by ID, area or plot and variant. Carry over the footprint and height in studs, base or mount, count, role, access or interaction clearance and palette. Use approved views from [04 · Asset Reference Images](04-asset-reference-images.md) to choose material breaks and smooth exceptions. Measure the actual imported faces for tiling. Return finish settings against the same IDs. Neither file is required.
+
+### Choose checks that fit the map
+
+| Surface or layout | Representative check |
+| --- | --- |
+| Single room or prop | Check a visible edge at the closest camera distance. Compare light and dark corners under the normal interior lighting. |
+| Repeated plots or upgrades | Try one original and one rotated copy if present. Compare empty, intermediate and expanded states. Recreate the plot and confirm only selected levels changed. |
+| Vertical course or moving platforms | Check top, side and underside as seen from above and below. Verify the pattern stays attached in motion and landing edges stay legible. |
+| Streets, islands or open terrain | Follow a connected curb, bridge or slope through its joins. Check distant repetition from the widest view. Disconnected islands may each use a local origin. |
+| Route, arena or hub | Check the busiest turn or interaction from the intended camera. Keep directional cues, boundaries and other players easy to see. |
 
 ## Choose pitch from a real view
 
-**Pitch** is the center-to-center distance between adjacent squares, in world studs. **Footprint** is the width of one raised top. **Relief** is how strongly the edge catches light. A Roblox texture tile can contain many squares.
+**Pitch** is the center-to-center distance between adjacent squares, in world studs. **Stud footprint** is the width of one raised top. **Relief** is how strongly the edge catches light. A Roblox texture tile can contain many squares.
 
 - Use supplied values first. If only a photo or screenshot is available, measure across several intervals on a known plane. Divide the calibrated distance from the first center to the last by the number of intervals. Six centers span five gaps. Record uncertainty for oblique views. Without a verified scale, use the image to judge density and mark your size as proposed.
-- With `Auto`, compare a fine, medium and coarse sample in the same framing. Choose one that reads in motion without overpowering route markers or flickering in the distance. Use a common pitch across connected surfaces. Document intentional changes on props.
+- With `Auto`, compare a fine, medium and coarse sample in the same framing. Choose one that reads during play without overpowering interaction cues or flickering in the distance. Use a common pitch across connected surfaces. Document intentional changes on props.
 - For a tile containing `nU × nV` evenly spaced squares, set its physical span to `nU × pitch` by `nV × pitch`. For example, a 4 × 4 tile at 1.5 studs between centers spans 6 × 6 studs. A 24-stud face shows four full tiles and sixteen cells along that axis. Verify the actual pattern before entering a value.
 
 If there is no reference pitch, choose a representative visible span and divide it by the desired number of cells. Try that pitch and options roughly 20% finer and coarser. Keep the camera, lighting and cell art unchanged. Count center intervals again on a known flat span. Save the selected pitch, measured result, viewing distance and why the other samples were weaker.
@@ -42,11 +58,11 @@ A non-square image may still contain square studs. A tile with four columns and 
 
 When making a new motif, start with the square occupying roughly two thirds of the cell width. Let a narrow bevel catch light along the top and one side. Use a softer opposite edge and a gap to the next square. For a 2D overlay use a restrained highlight and shadow over the base color. Keep the background transparent. For a material with normals, check the sign of the relief under a moving light. An inverted bevel can look like a hole. Inspect the full tile repeated three times in each direction for a visible border.
 
-Use the bright floor to set contrast. A saturated channel can clip away the highlight. Leave headroom in the material color, then check whether the opposite edge still defines the square in full sun. Check shade separately. Preserve the approved palette and lighting unless the user requests changes. Keep the cell spacing fixed when tuning contrast. Use [voxel 05](../../voxel/prompts/05-stud-textures.md) for a detailed mesh that needs a UV finish, and coordinate its pitch at the final imported scale.
+Use the brightest target face to set contrast. A saturated channel can clip away the highlight. Check that the opposite edge still defines the square in bright light and in shade. Preserve the approved palette and lighting unless the user requests changes. Keep the cell spacing fixed when tuning contrast. Use [voxel 05](../../voxel/prompts/05-stud-textures.md) for a detailed mesh that needs a UV finish, and coordinate its pitch at the final imported scale.
 
-## Build one continuous surface
+## Align connected surfaces
 
-Prefer a tiled texture or shared material over individual modeled squares on large areas. Keep the underlying palette. Use a mostly flat raised top, small bevels, a soft highlight and an opposite rim of shade. A printed grid should have a visible cue for which side rises. Test it on the brightest floor and in shade before spreading it across the world.
+Prefer a tiled texture or shared material on large areas. Keep the underlying palette. A printed grid should have a visible cue for which side rises. Test the sample under representative lighting before extending it to the other selected faces.
 
 | Method | Authoring and verification |
 | --- | --- |
@@ -54,11 +70,11 @@ Prefer a tiled texture or shared material over individual modeled squares on lar
 | Built-in surface | Confirm the selected face renders as expected in the saved place and at the intended graphics settings. Measure the visible repeat. If fixed spacing cannot meet the brief, use an approved tile or record the limitation. |
 | Mesh or material | Check scale after import on flat and sloped samples, including a diagonal. Keep color and relief maps registered. Check for stretching where a UV chart turns or ends. Record the material dependency and asset access. |
 
-Choose a shared seam origin. Measure from it along each face's U and V directions. Match the first complete row across adjacent pieces by carrying the pattern through the joint. On a rotated or reversed face, check a marked corner and the next row by eye. A shared numerical offset can still mirror a pattern. Keep spacing square. Let an edge band absorb a leftover strip rather than stretching one module or moving collision.
+Choose a shared origin for each connected surface. For independent modules or moving pieces, anchor the pattern to the module. If a plot meets a continuous street, check the joint at each placement or end the pattern at a deliberate trim. Measure from the origin along each face's U and V directions. Carry the pattern through each joint. On a rotated or reversed face, check a marked corner and the next row by eye. A shared numerical offset can still mirror a pattern. Keep spacing square. Let an edge band absorb a leftover strip without stretching a module or moving collision.
 
 For an aligned row of modules calculate the phase from the **signed distance** to the common origin, modulo the tile span. A 10-stud module with a 6-stud tile leaves the next module starting 4 studs into the tile. The third 10-stud module starts 2 studs into the tile. Mark one cell in a temporary test copy to check the actual offset direction, then remove the mark. On a 90-degree floor-to-wall join, carry the row spacing along the common edge. Orient the other axis up the wall. Align at least two consecutive centers across each join. Recheck a mirrored wall and the last piece in a long chain.
 
-Check the sample at player height. Apply it only to the selected faces. Avoid duplicate overlays, hidden layers and overlapping surfaces that shimmer. Limit modeled accents to places where they change the silhouette or need a real shadow. Record their instance or triangle cost. Reapplying the finish should update the same material assignments.
+Check the sample from the intended player camera. Apply it only to the selected faces. Avoid duplicate overlays, hidden layers and overlapping surfaces that shimmer. Limit modeled accents to places where they change the silhouette or need a real shadow. Record their instance or triangle cost. Reapplying the finish should update the same material assignments.
 
 If no usable texture is available, deliver an original tile and its repeat specification when the tools allow. Use a working local preview method, label any pending import and report what will display on a fresh machine. Never invent asset IDs or upload a material without authorization.
 
@@ -74,13 +90,13 @@ If no usable texture is available, deliver an original tile and its repeat speci
 
 ## Verify the saved result
 
-1. Reopen the output. Verify the textures load in the intended environment. Compare positions, sizes, pivots, collision and minimum usable width against the baseline. Walk across the finished seams and transitions.
-2. Capture matching before and after frames with the same camera transform, field of view, viewport, lighting and exposure. Include a close crop with several repeats, an adjoining seam and a phone-sized running view. Check direct light and shade separately. Keep recording frames clean and identify the scale, view direction and measured interval in annotations or a keyed shot list.
+1. Reopen the output. Verify the textures load in the intended environment. Compare positions, sizes, pivots, collision, usable space and interactions against the baseline. Check relevant transitions, copies and upgrade states, including an excluded surface where available.
+2. Capture matching before and after frames with the same camera transform, field of view, viewport, lighting and exposure. Include a close crop with several repeats, a seam if present and the gameplay view at target size. For mobile traversal, include a phone-sized moving view. Check the brightest and darkest expected lighting. Keep recording frames clean and identify scale, view direction and measured interval in annotations or a keyed shot list.
 3. Review at target size. Look for clipped edge squares, phase jumps, flat areas in sunlight, blown highlights and distracting distant repetition. Count instances and texture layers before and after. Separate measured device performance from simulated screen framing.
 4. Deliver an editable local copy and any permitted material files. Include a table of surface names, face dimensions, method, tile span, pitch, alignment treatment and exceptions. Distinguish supplied, proposed, estimated and measured values. List unresolved asset permissions and any checks still needed in Studio.
 
 Use one row per distinct surface treatment. Record numeric offsets in the face's local orientation. For a fixed native treatment, label unavailable controls as fixed.
 
-| Surface and face | Size U × V | Material and source | Cells per tile | Span U × V | Pitch | Origin and offsets | Reason or exception |
+| ID, state and face | Size U × V | Material and source | Cells per tile | Span U × V | Pitch | Origin and offsets | Reason or exception |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Group and face] | [studs] | [editable assignment] | [counts] | [studs] | [studs, evidence] | [axes and studs] | [check at target view] |
+| [Object, level if relevant, face] | [studs] | [editable assignment] | [counts] | [studs] | [studs, evidence] | [axes and studs] | [check at target view] |
